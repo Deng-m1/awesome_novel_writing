@@ -9,7 +9,7 @@ Organizes whole-novel production around worldbuilding, characters, chapter-by-ch
 
 - Category: Novel-writing software and workbenches; form: Desktop / self-hosted workbench.
 - Applicability boundary: Formerly AI Novel Writing Assistant; licensing must be verified for both the core and the commercial components.
-- Maintenance status: Commits in the last 90 days; 694 commits in the last 30 days, 1152 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 664 commits in the last 30 days, 1154 in the last 90 days.
 - License: [AGPL-3.0 + commercial addendum](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE); Additional license terms present. The LICENSE lists AGPL plus a note that service-style commercial use is authorized separately; recorded as the author states it, not simplified into unconditional AGPL.
 - Feature review: 2026-11-05; [Source 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7).
 
@@ -19,7 +19,7 @@ Long-form writing workbench covering settings, chapter blueprints, drafting, rev
 
 - Category: Novel-writing software and workbenches; form: Desktop app.
 - Applicability boundary: Formerly AI Novel Writer; models must be supplied separately, and the desktop flagship product and the DSH development-preview plugin should be viewed separately.
-- Maintenance status: Commits in the last 90 days; 3126 commits in the last 30 days, 6618 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 3348 commits in the last 30 days, 6838 in the last 90 days.
 - License: [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17).
 
@@ -29,7 +29,7 @@ Plain-text novel editor using Markdown-like formatting and lightweight metadata 
 
 - Category: Novel-writing software and workbenches; form: Desktop app (plain-text Markdown-style).
 - Applicability boundary: Purely local without built-in AI text generation; focuses on structured manuscript authoring and version control rather than LLM-driven drafting.
-- Maintenance status: Commits in the last 90 days; 95 commits in the last 30 days, 509 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 93 commits in the last 30 days, 505 in the last 90 days.
 - License: [GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md); Open license verified. Root LICENSE.md is GPL-3.0 per GitHub SPDX; desktop packaging and third-party dependencies carry their own terms.
 - Feature review: 2026-12-01; [Source 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9).
 
@@ -39,7 +39,7 @@ Local-first storytelling tool covering novel creation, story adaptation and inte
 
 - Category: Novel-writing software and workbenches; form: Creation workbench.
 - Applicability boundary: Also includes screenplays, comics and interactive worlds; not every feature should be read as prose-writing capability.
-- Maintenance status: Commits in the last 90 days; 1441 commits in the last 30 days, 3439 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 1314 commits in the last 30 days, 3434 in the last 90 days.
 - License: [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
 
@@ -49,7 +49,7 @@ Organizes long-form writing with an editor, project files and extensible tools.
 
 - Category: Novel-writing software and workbenches; form: Creation IDE / preview.
 - Applicability boundary: v2 is currently being rebuilt; the AI writing studio and more are listed on the roadmap, not claimed as done from old-version features.
-- Maintenance status: Commits in the last 90 days; 6753 commits in the last 30 days, 12092 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 6624 commits in the last 30 days, 12044 in the last 90 days.
 - License: [AGPL-3.0](https://api.github.com/repos/notnotype/neuro-book/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/notnotype/neuro-book/blob/16cfeb9d589761ee823ab6e87bebeec58ba7abf1/README.md#L26).
 
@@ -69,7 +69,7 @@ Puts novels, interactive stories, a lore library and agent tools in one workspac
 
 - Category: Novel-writing software and workbenches; form: Creation platform.
 - Applicability boundary: Also covers role-play; role-play experience features are not the same as automatic long-form novel generation.
-- Maintenance status: Commits in the last 90 days; 52 commits in the last 30 days, 299 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 52 commits in the last 30 days, 297 in the last 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/alfredxw/denova/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/alfredxw/denova/blob/94562b4e918da50487f609fa27522f339eba9bec/README.md#L58).
 
@@ -89,7 +89,7 @@ Supports long-form co-creation with settings, characters and customizable Prompt
 
 - Category: Novel-writing software and workbenches; form: Cross-platform app.
 - Applicability boundary: The project explicitly does not target getting a whole novel automatically from a single prompt.
-- Maintenance status: Commits in the last 90 days; 19 commits in the last 30 days, 92 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 19 commits in the last 30 days, 91 in the last 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/syrizelink/OpenFic/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/syrizelink/OpenFic/blob/efcfd94ce12f795fac597f9265fd817aa4afeb29/README.md#L15).
 
@@ -129,7 +129,7 @@ Combines outlining, drafting, rewriting and review with a local RAG library.
 
 - Category: Novel-writing software and workbenches; form: Desktop IDE.
 - Applicability boundary: Local storage does not mean manuscripts stay private when a remote model is called.
-- Maintenance status: Commits in the last 90 days; 0 commits in the last 30 days, 12 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 0 commits in the last 30 days, 10 in the last 90 days.
 - License: [GPL-3.0](https://api.github.com/repos/heider-x/vela/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/heider-x/vela/blob/4ab34640d33d9bb560c313fac8788a83aba18884/README.md#L22).
 
@@ -189,7 +189,7 @@ Creation-agent system supporting story planning, writing, review and revision.
 
 - Category: Automated writing agents and creation engines; form: Creation agent / workbench.
 - Applicability boundary: Novels, screenplays, interactive content and translation are all in scope; models and human review still shape the results.
-- Maintenance status: Commits in the last 90 days; 5 commits in the last 30 days, 102 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 6 commits in the last 30 days, 103 in the last 90 days.
 - License: [AGPL-3.0](https://api.github.com/repos/Narcooo/inkos/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/Narcooo/inkos/blob/53adac4e974b54dafda975edc4edd07cad364c18/README.md#L6).
 
@@ -199,7 +199,7 @@ Organizes novel creation, style processing and content review through AI workflo
 
 - Category: Automated writing agents and creation engines; form: Creation engine.
 - Applicability boundary: A writing engine; actual operation and required models follow the repository's current configuration.
-- Maintenance status: Commits in the last 90 days; 24 commits in the last 30 days, 175 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 24 commits in the last 30 days, 167 in the last 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/LiPu-jpg/Openwrite/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/LiPu-jpg/Openwrite/blob/a8b9e782a9d27c50edbea1e9beb36b8d45d47f5b/README.md#L10).
 
@@ -259,7 +259,7 @@ Skill workflows covering web-novel research, teardown, long- and short-form writ
 
 - Category: Long-form creation skills and method frameworks; form: Agent skill pack.
 - Applicability boundary: Runs inside an existing agent; material harvesting and text-generation quality are not conflated.
-- Maintenance status: Commits in the last 90 days; 37 commits in the last 30 days, 139 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 33 commits in the last 30 days, 138 in the last 90 days.
 - License: [MIT](https://api.github.com/repos/zenstory-ai/oh-story-claudecode/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/zenstory-ai/oh-story-claudecode/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8).
 
@@ -289,7 +289,7 @@ Story creation plugin for DeepSeek Harness integrating four visual workbenches f
 
 - Category: Long-form creation skills and method frameworks; form: Visual creation plugin (DeepSeek Harness).
 - Applicability boundary: Requires the DeepSeek Harness host runtime and external model keys; not a standalone offline whole-book generator.
-- Maintenance status: Commits in the last 90 days; 16 commits in the last 30 days, 51 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 16 commits in the last 30 days, 50 in the last 90 days.
 - License: [MIT](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/LICENSE); Open license verified. Root LICENSE is MIT per GitHub SPDX; external model APIs and creative assets carry separate licenses.
 - Feature review: 2026-12-01; [Source 1](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/README.md#L8).
 
@@ -309,7 +309,7 @@ BYOK local web-fiction co-writing workbench combining structured worldbooks, det
 
 - Category: Long-form creation skills and method frameworks; form: Gated co-writing workbench (Desktop).
 - Applicability boundary: README states it is a Simplified-Chinese-only public beta targeting Windows desktop with user-supplied API keys and no English UI planned.
-- Maintenance status: Commits in the last 90 days; 3 commits in the last 30 days, 299 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 3 commits in the last 30 days, 282 in the last 90 days.
 - License: [MIT](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/LICENSE); Open license verified. Root LICENSE is MIT per GitHub SPDX; connected model APIs and imported works retain their own terms.
 - Feature review: 2026-12-01; [Source 1](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L12) · [Source 2](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L15).
 
@@ -419,9 +419,19 @@ Diagnoses and rewrites templated AI style, with detect-only and in-place edit mo
 
 - Category: Style revision, de-templating and quality checks; form: Agent Skill / checker.
 - Applicability boundary: General-purpose writing revision; reducing formulaic patterns does not prove a text's authorship.
-- Maintenance status: Commits in the last 90 days; 101 commits in the last 30 days, 403 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 108 commits in the last 30 days, 363 in the last 90 days.
 - License: [MIT](https://api.github.com/repos/conorbronsdon/avoid-ai-writing/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/conorbronsdon/avoid-ai-writing/blob/ccc8fc486c3a1dd6cc00be6258a6db3b12e801d3/README.md#L5).
+
+## [Humanizer](https://github.com/blader/humanizer)
+
+Checks and rewrites text against common AI writing features.
+
+- Category: Style revision, de-templating and quality checks; form: English polishing Skill.
+- Applicability boundary: Mainly general English style revision; novel quality is not separately evaluated.
+- Maintenance status: Commits in the last 90 days; 32 commits in the last 30 days, 77 in the last 90 days.
+- License: [MIT](https://api.github.com/repos/blader/humanizer/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
+- Feature review: 2026-11-05; [Source 1](https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/README.md#L8).
 
 ## [Humanize KR (im-not-ai)](https://github.com/epoko77-ai/im-not-ai)
 
@@ -429,7 +439,7 @@ Korean CLI skill that detects and rewrites translationese and mechanical paralle
 
 - Category: Style revision, de-templating and quality checks; form: Korean humanizer CLI Skill.
 - Applicability boundary: Dedicated to Korean prose polishing (included as an adjacent multi-language humanizer reference), not Chinese or English novel serialization.
-- Maintenance status: Commits in the last 90 days; 124 commits in the last 30 days, 196 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 124 commits in the last 30 days, 192 in the last 90 days.
 - License: [MIT](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/LICENSE); Open license verified. Root LICENSE is MIT per GitHub SPDX; before/after reduction figures come from the author's own evaluation notes.
 - Feature review: 2026-12-01; [Source 1](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L9) · [Source 2](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L11).
 
@@ -442,16 +452,6 @@ Repairs novel narrative structure before touching wording; rules for other genre
 - Maintenance status: Commits in the last 90 days; 23 commits in the last 30 days, 254 in the last 90 days.
 - License: [MIT](https://api.github.com/repos/Nanako0129/sepia/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [Source 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7).
-
-## [Humanizer](https://github.com/blader/humanizer)
-
-Checks and rewrites text against common AI writing features.
-
-- Category: Style revision, de-templating and quality checks; form: English polishing Skill.
-- Applicability boundary: Mainly general English style revision; novel quality is not separately evaluated.
-- Maintenance status: Commits in the last 90 days; 8 commits in the last 30 days, 53 in the last 90 days.
-- License: [MIT](https://api.github.com/repos/blader/humanizer/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
-- Feature review: 2026-11-05; [Source 1](https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/README.md#L8).
 
 ## [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)
 
@@ -519,7 +519,7 @@ Organizes creation around short-drama story development, scripts, assets and sto
 
 - Category: Screenplays, short-drama adaptation and film narration; form: Short-drama skill pack.
 - Applicability boundary: The parts related to novel adaptation are kept; video-generation costs are not part of the text tool itself.
-- Maintenance status: Commits in the last 90 days; 28 commits in the last 30 days, 133 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 28 commits in the last 30 days, 132 in the last 90 days.
 - License: [MIT](https://api.github.com/repos/zenstory-ai/drama-skills/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/zenstory-ai/drama-skills/blob/c8f90a79032da8dd3deeec2da3abd2b063939fe5/README.md#L5).
 
@@ -529,7 +529,7 @@ Seven short-drama production skills: novel-outline adaptation plans, novel-chara
 
 - Category: Screenplays, short-drama adaptation and film narration; form: Short-drama production skill pack.
 - Applicability boundary: Deliverables stop at shoot-ready text and setting packs; nothing renders video. Only character-refs needs an image model (your own ComfyUI with Qwen Image, codex local image generation or an OpenAI key); the other skills need Node 18+ and your current session quota, with no API key. The skills are Chinese-first: novel-characters writes Chinese profiles even from an English source novel, and reports default to a Chinese UI unless you pass --lang en. The storyboard does not import staging.json yet, so opening blocking sentences must be copied into the first segment by hand; segments are capped at 15 seconds per generation with 2-5 second cuts. The one-page assembler covers only the outline, characters, art, screenplay and storyboard reports, not the staging report or the character-refs gallery. install.sh links the skills into Claude Code and Codex by symlink. The top of the README carries an APIMart sponsor link and the author's paid products, Reelbench Studio and a WeChat mini program.
-- Maintenance status: Commits in the last 90 days; 1 commits in the last 30 days, 50 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 1 commits in the last 30 days, 48 in the last 90 days.
 - License: [Apache-2.0](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/LICENSE); Open license verified. Repo root LICENSE is Apache-2.0; example corpora, report media and the third-party image models character-refs calls follow their own terms.
 - Feature review: 2026-12-02; [Source 1](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L48) · [Source 2](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L98) · [Source 3](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L186) · [Source 4](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L188) · [Source 5](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L190).
 
@@ -539,7 +539,7 @@ Cross-platform C++/Qt screenwriting and story environment by the KIT Scenarist t
 
 - Category: Screenplays, short-drama adaptation and film narration; form: Cross-platform screenwriting & story desktop app.
 - Applicability boundary: Traditional multi-format authoring suite without a built-in LLM screenplay generation pipeline; under active release iteration.
-- Maintenance status: Commits in the last 90 days; 55 commits in the last 30 days, 146 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 60 commits in the last 30 days, 147 in the last 90 days.
 - License: [GPL-3.0](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/LICENSE); Open license verified. Root LICENSE is GPL-3.0 per GitHub SPDX; packaged binaries and optional commercial services carry separate terms.
 - Feature review: 2026-12-01; [Source 1](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/README.md#L9).
 
@@ -549,7 +549,7 @@ Collection of 27 agentskills.io-compatible skills for screenwriting, television 
 
 - Category: Screenplays, short-drama adaptation and film narration; form: Screenwriting & dramaturgy Agent Skills.
 - Applicability boundary: Provides structured methodology and prompts inside a host coding/writing agent; contains no built-in video or storyboard renderer.
-- Maintenance status: Commits in the last 90 days; 6 commits in the last 30 days, 12 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 6 commits in the last 30 days, 9 in the last 90 days.
 - License: [MIT](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/LICENSE); Open license verified. Root LICENSE is MIT per GitHub SPDX.
 - Feature review: 2026-12-01; [Source 1](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/README.md#L5).
 
