@@ -28,7 +28,7 @@ The diagram is a selection path; individual projects cover different scopes. The
 
 ## Current coverage
 
-**59 projects, covering all 14 deduplicated reference projects.** Feature review: 2026-12-02; metrics snapshot: `2026-12-13T14:55:37+00:00` (UTC).
+**59 projects, covering all 14 deduplicated reference projects.** Feature review: 2026-12-02; metrics snapshot: `2026-12-14T16:16:46+00:00` (UTC).
 
 Within each category, projects are grouped by maintenance tier first, then ranked by a blend of stars (40%), 90-day commit activity (35%) and the most recent default-branch commit (25%); archived projects come last. **The maintenance score does not measure novel quality, literary level, or one-click book-completion success.**
 
@@ -40,7 +40,7 @@ Within each category, projects are grouped by maintenance tier first, then ranke
 | --- | --- | --- |
 | Novel-writing software and workbenches | 18 | Biz Novel Studio, Pagekin, novelWriter |
 | Automated writing agents and creation engines | 7 | InkOS, Openwrite, Fibb |
-| Long-form creation skills and method frameworks | 10 | Oh Story, chinese-novelist, webnovel-writer-opencode |
+| Long-form creation skills and method frameworks | 10 | Oh Story, webnovel-writer-opencode, chinese-novelist |
 | Style extraction and voice modeling | 6 | xin-skills Novel Style Lock, Writing Voice Skill, WriterDNA |
 | Style revision, de-templating and quality checks | 10 | avoid-ai-writing, Humanizer, Humanize KR (im-not-ai) |
 | Screenplays, short-drama adaptation and film narration | 7 | drama-skills, shuohao-skills, Story Architect (starc) |
@@ -50,33 +50,33 @@ Within each category, projects are grouped by maintenance tier first, then ranke
 
 | Project | Purpose | Form | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Biz Novel Studio](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) ★ · License caution | Organizes whole-novel production around worldbuilding, characters, chapter-by-chapter writing and checks. | Desktop / self-hosted workbench | 3,693 | 1,154 | 2026-12-13 | 88.4 | AGPL-3.0 + commercial addendum |
-| [Pagekin](https://github.com/EthanYoQ/Pagekin) ★ | Long-form writing workbench covering settings, chapter blueprints, drafting, review and revision. | Desktop app | 3,295 | 6,838 | 2026-12-13 | 88.1 | GPL-3.0 |
-| [novelWriter](https://github.com/saga-soft/novelWriter) | Plain-text novel editor using Markdown-like formatting and lightweight metadata tags for assembling multi-document long fiction and cross-references. | Desktop app (plain-text Markdown-style) | 3,280 | 505 | 2026-12-01 | 85.1 | GPL-3.0 |
-| [StoryForge](https://github.com/yuanbw2025/storyforge) | Local-first storytelling tool covering novel creation, story adaptation and interactive experiences. | Creation workbench | 1,087 | 3,434 | 2026-12-13 | 84.2 | MIT |
-| [NeuroBook](https://github.com/notnotype/neuro-book) | Organizes long-form writing with an editor, project files and extensible tools. | Creation IDE / preview | 848 | 12,044 | 2026-12-12 | 83.1 | AGPL-3.0 |
-| [Reveric](https://github.com/looplj/reveric) ★ · License caution | Desktop creation workbench that connects long-form novels, screenplay adaptation, storyboarding, a 3D director's desk and editing through agents. | Local-first desktop creation workbench | 1,172 | 349 | 2026-12-12 | 82.3 | AGPL-3.0 + Section 7 attribution |
-| [Denova](https://github.com/alfredxw/denova) ★ | Puts novels, interactive stories, a lore library and agent tools in one workspace. | Creation platform | 1,087 | 297 | 2026-12-11 | 80.7 | Apache-2.0 |
-| [Goink](https://github.com/sigpanic/goink) | Writing system combining agent writing decisions, structured memory and post-writing state checks. | Desktop app | 570 | 407 | 2026-12-11 | 80.3 | AGPL-3.0 |
-| [OpenFic](https://github.com/syrizelink/OpenFic) | Supports long-form co-creation with settings, characters and customizable Prompt/Agent workflows. | Cross-platform app | 1,331 | 91 | 2026-12-11 | 74.9 | Apache-2.0 |
-| [Easy Writing](https://github.com/yilujian/easy-writing) ★ | Local chapter editing, word-count statistics, AI-assisted creation and work management. | Desktop app | 1,039 | 16 | 2026-12-08 | 63.7 | AGPL-3.0 |
-| [Novel Studio](https://github.com/bbaz123/novel-studio) | Editor combined with story settings, character state, foreshadowing management and continuity checks. | Local web workbench | 10 | 175 | 2026-12-09 | 61.3 | MIT |
-| [AI Novel Generator](https://github.com/YILING0013/AI_NovelGenerator) | Keeps characters, relationships, story plans and manuscripts in a project; candidate text is generated, then reviewed and saved by the author. | Local workbench | 6,640 | 5 | 2026-11-05 | 57.0 | AGPL-3.0 |
-| [Vela](https://github.com/heider-x/vela) | Combines outlining, drafting, rewriting and review with a local RAG library. | Desktop IDE | 592 | 10 | 2026-10-19 | 49.2 | GPL-3.0 |
-| [NovelClaw](https://github.com/iLearn-Lab/NovelClaw) | Organizes long-running creation with chapter drafts, inspectable runs, review and editable memory. | Self-hosted workbench | 379 | 3 | 2026-10-12 | 41.0 | MIT |
-| [51mazi](https://github.com/xiaoshengxianjun/51mazi) | Novel editor and creation-assistance tool with AI writing and writing-material features. | Desktop app | 520 | 0 | 2026-08-31 | 29.6 | MIT |
-| [QingZhu](https://github.com/FlickeringLamp/ai-novelist) | Explores AI text co-creation through tool calling and human-in-the-loop review. | Desktop creation tool | 227 | 0 | 2026-07-25 | 24.1 | MIT |
-| [xnovelist](https://github.com/giapnguyen74/xnovelist) | Organizes manuscripts locally in the browser while you supply models for AI writing assistance. | Browser-local app | 13 | 0 | 2026-06-08 | 12.3 | MIT |
+| [Biz Novel Studio](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) ★ · License caution | Organizes whole-novel production around worldbuilding, characters, chapter-by-chapter writing and checks. | Desktop / self-hosted workbench | 3,707 | 1,154 | 2026-12-13 | 88.2 | AGPL-3.0 + commercial addendum |
+| [Pagekin](https://github.com/EthanYoQ/Pagekin) ★ | Long-form writing workbench covering settings, chapter blueprints, drafting, review and revision. | Desktop app | 3,335 | 7,094 | 2026-12-14 | 88.2 | GPL-3.0 |
+| [novelWriter](https://github.com/saga-soft/novelWriter) | Plain-text novel editor using Markdown-like formatting and lightweight metadata tags for assembling multi-document long fiction and cross-references. | Desktop app (plain-text Markdown-style) | 3,282 | 505 | 2026-12-01 | 84.8 | GPL-3.0 |
+| [StoryForge](https://github.com/yuanbw2025/storyforge) | Local-first storytelling tool covering novel creation, story adaptation and interactive experiences. | Creation workbench | 1,091 | 3,411 | 2026-12-13 | 84.0 | MIT |
+| [NeuroBook](https://github.com/notnotype/neuro-book) | Organizes long-form writing with an editor, project files and extensible tools. | Creation IDE / preview | 852 | 12,036 | 2026-12-12 | 82.9 | AGPL-3.0 |
+| [Reveric](https://github.com/looplj/reveric) ★ · License caution | Desktop creation workbench that connects long-form novels, screenplay adaptation, storyboarding, a 3D director's desk and editing through agents. | Local-first desktop creation workbench | 1,177 | 349 | 2026-12-12 | 82.0 | AGPL-3.0 + Section 7 attribution |
+| [Goink](https://github.com/sigpanic/goink) | Writing system combining agent writing decisions, structured memory and post-writing state checks. | Desktop app | 571 | 405 | 2026-12-14 | 80.8 | AGPL-3.0 |
+| [Denova](https://github.com/alfredxw/denova) ★ | Puts novels, interactive stories, a lore library and agent tools in one workspace. | Creation platform | 1,090 | 295 | 2026-12-11 | 80.4 | Apache-2.0 |
+| [OpenFic](https://github.com/syrizelink/OpenFic) | Supports long-form co-creation with settings, characters and customizable Prompt/Agent workflows. | Cross-platform app | 1,333 | 91 | 2026-12-11 | 74.6 | Apache-2.0 |
+| [Easy Writing](https://github.com/yilujian/easy-writing) ★ | Local chapter editing, word-count statistics, AI-assisted creation and work management. | Desktop app | 1,043 | 16 | 2026-12-08 | 63.4 | AGPL-3.0 |
+| [Novel Studio](https://github.com/bbaz123/novel-studio) | Editor combined with story settings, character state, foreshadowing management and continuity checks. | Local web workbench | 10 | 179 | 2026-12-14 | 62.5 | MIT |
+| [AI Novel Generator](https://github.com/YILING0013/AI_NovelGenerator) | Keeps characters, relationships, story plans and manuscripts in a project; candidate text is generated, then reviewed and saved by the author. | Local workbench | 6,651 | 5 | 2026-11-05 | 56.8 | AGPL-3.0 |
+| [Vela](https://github.com/heider-x/vela) | Combines outlining, drafting, rewriting and review with a local RAG library. | Desktop IDE | 594 | 10 | 2026-10-19 | 49.1 | GPL-3.0 |
+| [NovelClaw](https://github.com/iLearn-Lab/NovelClaw) | Organizes long-running creation with chapter drafts, inspectable runs, review and editable memory. | Self-hosted workbench | 379 | 3 | 2026-10-12 | 40.8 | MIT |
+| [51mazi](https://github.com/xiaoshengxianjun/51mazi) | Novel editor and creation-assistance tool with AI writing and writing-material features. | Desktop app | 520 | 0 | 2026-08-31 | 29.5 | MIT |
+| [QingZhu](https://github.com/FlickeringLamp/ai-novelist) | Explores AI text co-creation through tool calling and human-in-the-loop review. | Desktop creation tool | 227 | 0 | 2026-07-25 | 24.0 | MIT |
+| [xnovelist](https://github.com/giapnguyen74/xnovelist) | Organizes manuscripts locally in the browser while you supply models for AI writing assistance. | Browser-local app | 13 | 0 | 2026-06-08 | 12.2 | MIT |
 | [Agnes Creative OS](https://github.com/MXD706/agnes) · License caution | Novel workbench spanning worldbuilding, characters, plot, chapters, review and long-term memory. | Local workbench | 3 | 0 | 2026-05-27 | 7.5 | Unverified |
 
 ### Automated writing agents and creation engines
 
 | Project | Purpose | Form | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [InkOS](https://github.com/Narcooo/inkos) ★ | Creation-agent system supporting story planning, writing, review and revision. | Creation agent / workbench | 11,733 | 103 | 2026-12-13 | 83.6 | AGPL-3.0 |
-| [Openwrite](https://github.com/LiPu-jpg/Openwrite) | Organizes novel creation, style processing and content review through AI workflows. | Creation engine | 1,102 | 167 | 2026-11-27 | 74.0 | Apache-2.0 |
-| [Fibb](https://github.com/Ckokoski/Fibb) | Local-first autonomous AI writing agent for fiction and nonfiction authors, orchestrating research, outlining, drafting, revision, formatting, and launch prep with user keys. | Local-first autonomous writing Agent | 142 | 73 | 2026-11-02 | 57.3 | MIT |
-| [novel-harness / Storyteller](https://github.com/Dankular/Storyteller) · License caution | Supports chaptered long-form writing with story settings, plot points, a foreshadowing ledger and continuity records. | Writing harness | 0 | 0 | 2026-09-12 | 9.0 | Unverified |
+| [InkOS](https://github.com/Narcooo/inkos) ★ | Creation-agent system supporting story planning, writing, review and revision. | Creation agent / workbench | 11,749 | 103 | 2026-12-13 | 83.3 | AGPL-3.0 |
+| [Openwrite](https://github.com/LiPu-jpg/Openwrite) | Organizes novel creation, style processing and content review through AI workflows. | Creation engine | 1,110 | 165 | 2026-11-27 | 73.7 | Apache-2.0 |
+| [Fibb](https://github.com/Ckokoski/Fibb) | Local-first autonomous AI writing agent for fiction and nonfiction authors, orchestrating research, outlining, drafting, revision, formatting, and launch prep with user keys. | Local-first autonomous writing Agent | 142 | 73 | 2026-11-02 | 57.1 | MIT |
+| [novel-harness / Storyteller](https://github.com/Dankular/Storyteller) · License caution | Supports chaptered long-form writing with story settings, plot points, a foreshadowing ledger and continuity records. | Writing harness | 0 | 0 | 2026-09-12 | 8.9 | Unverified |
 | [Novelist Agent](https://github.com/AxolDad/novelist) · License caution | Maintains characters, plot and voice across a long novel using database memory and multi-reviewer mechanisms. | Agent system / alpha | 2 | 0 | 2026-01-06 | 4.4 | Unverified |
 | [Long-Novel-GPT](https://github.com/MaoXiaoYuZ/Long-Novel-GPT) · License caution | Organizes long-novel generation through layered expansion of outlines, chapters and text. | Long-form generator / agent | 1,267 | 0 | 2025-11-05 | 25.1 | Unverified |
 | [Kimi Writing Agent](https://github.com/Doriandarko/kimi-writer) · License caution | Uses a model to plan, write, manage files and recover long-form work from context summaries. | CLI / agent | 598 | 0 | 2025-11-08 | 22.5 | MIT + commercial attribution clause |
@@ -85,14 +85,14 @@ Within each category, projects are grouped by maintenance tier first, then ranke
 
 | Project | Purpose | Form | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode) | Skill workflows covering web-novel research, teardown, long- and short-form writing and revision. | Agent skill pack | 9,384 | 138 | 2026-12-06 | 82.6 | MIT |
-| [chinese-novelist](https://github.com/PenglongHuang/chinese-novelist-skill) ★ | Assists Chinese-language novel creation through Q&A, creation memory and chapter constraints. | Agent Skill | 6,308 | 54 | 2026-12-04 | 75.6 | MIT |
-| [webnovel-writer-opencode](https://github.com/lujih/webnovel-writer-opencode) | Adapts the long-form web-novel workflow to OpenCode and adds writing-management features. | OpenCode port / extension | 230 | 261 | 2026-12-12 | 75.0 | GPL-3.0 |
-| [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) | Story creation plugin for DeepSeek Harness integrating four visual workbenches for web fiction, short dramas, interactive story games, and video recaps. | Visual creation plugin (DeepSeek Harness) | 893 | 50 | 2026-12-08 | 69.3 | MIT |
-| [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | Supports long serialized web-novel writing with layered planning, story state and retrieval. | Agent plugin / skill | 8,194 | 17 | 2026-11-19 | 66.7 | GPL-3.0 |
-| [QianBi-Novel](https://github.com/GLFzr/QianBi-Novel) | BYOK local web-fiction co-writing workbench combining structured worldbooks, deterministic regex gate checks, and three-layer review to guard long-form continuity. | Gated co-writing workbench (Desktop) | 55 | 282 | 2026-11-23 | 65.8 | MIT |
-| [FuFu](https://github.com/usagifufu/FuFu-Novel-Writing) · License caution | Long-form writing flow organizing research, worldbuilding, outlines, foreshadowing, chapters and review. | WorkBuddy skill pack | 5 | 12 | 2026-10-19 | 34.2 | Unverified |
-| [Novel Writer Skill](https://github.com/xin-yi33/-novel-writer-skill) | Web-novel creation Skill spanning outlines, long-form memory, writer's-block helper and publishing flows, featuring an 8-dimension Chinese fiction craft and quality guide. | Skill pack | 3 | 1 | 2026-09-18 | 18.3 | MIT |
+| [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode) | Skill workflows covering web-novel research, teardown, long- and short-form writing and revision. | Agent skill pack | 9,420 | 138 | 2026-12-14 | 84.4 | MIT |
+| [webnovel-writer-opencode](https://github.com/lujih/webnovel-writer-opencode) | Adapts the long-form web-novel workflow to OpenCode and adds writing-management features. | OpenCode port / extension | 232 | 273 | 2026-12-14 | 75.5 | GPL-3.0 |
+| [chinese-novelist](https://github.com/PenglongHuang/chinese-novelist-skill) ★ | Assists Chinese-language novel creation through Q&A, creation memory and chapter constraints. | Agent Skill | 6,347 | 54 | 2026-12-04 | 75.3 | MIT |
+| [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | Supports long serialized web-novel writing with layered planning, story state and retrieval. | Agent plugin / skill | 8,201 | 26 | 2026-12-14 | 74.8 | GPL-3.0 |
+| [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) | Story creation plugin for DeepSeek Harness integrating four visual workbenches for web fiction, short dramas, interactive story games, and video recaps. | Visual creation plugin (DeepSeek Harness) | 899 | 51 | 2026-12-13 | 70.6 | MIT |
+| [QianBi-Novel](https://github.com/GLFzr/QianBi-Novel) | BYOK local web-fiction co-writing workbench combining structured worldbooks, deterministic regex gate checks, and three-layer review to guard long-form continuity. | Gated co-writing workbench (Desktop) | 54 | 222 | 2026-11-23 | 64.2 | MIT |
+| [FuFu](https://github.com/usagifufu/FuFu-Novel-Writing) · License caution | Long-form writing flow organizing research, worldbuilding, outlines, foreshadowing, chapters and review. | WorkBuddy skill pack | 5 | 11 | 2026-10-19 | 33.6 | Unverified |
+| [Novel Writer Skill](https://github.com/xin-yi33/-novel-writer-skill) | Web-novel creation Skill spanning outlines, long-form memory, writer's-block helper and publishing flows, featuring an 8-dimension Chinese fiction craft and quality guide. | Skill pack | 3 | 1 | 2026-09-18 | 18.2 | MIT |
 | [novel-writing-framework](https://github.com/LAY-lgtm/novel-writing-framework) ★ | Turns outlining, chapter-by-chapter writing, self-checks and platform adaptation into an engineered writing method. | Methodology / agent skill | 287 | 0 | 2026-05-31 | 22.5 | MIT |
 | [long-novel-writer](https://github.com/jiaw-Zh/long-novel-writer) · License caution | Organizes long serialization around layered summaries and story-fact management. | Long-form writing Skill | 97 | 0 | 2026-05-15 | 18.3 | Unverified |
 
@@ -100,9 +100,9 @@ Within each category, projects are grouped by maintenance tier first, then ranke
 
 | Project | Purpose | Form | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [xin-skills Novel Style Lock](https://github.com/oscar-wang-xin/xin-skills) | Extracts ten-dimensional style specifications and statistical prose baselines into runnable Agent Skills, bundling 139 style packs across Chinese web fiction and wuxia authors. | Skill pack | 56 | 30 | 2026-11-27 | 54.3 | MIT |
-| [Writing Voice Skill](https://github.com/shannhk/writing-voice-skill) · License caution | Extracts writing-voice DNA via a 6-layer cognitive archaeology framework (surface patterns, psychological architecture, rhythms, syntax) into JSON profiles and markdown reports. | Skill | 28 | 1 | 2026-11-20 | 34.9 | Unverified |
-| [WriterDNA](https://github.com/liangjfblue/writer-dna) · License caution | Dual-track style distiller (persona track and craft track) that builds a traceable style wiki from samples and compiles a personal writing Skill with runtime feedback overrides. | Skill distiller | 121 | 0 | 2026-04-13 | 18.4 | Unverified |
+| [xin-skills Novel Style Lock](https://github.com/oscar-wang-xin/xin-skills) | Extracts ten-dimensional style specifications and statistical prose baselines into runnable Agent Skills, bundling 139 style packs across Chinese web fiction and wuxia authors. | Skill pack | 56 | 30 | 2026-11-27 | 54.0 | MIT |
+| [Writing Voice Skill](https://github.com/shannhk/writing-voice-skill) · License caution | Extracts writing-voice DNA via a 6-layer cognitive archaeology framework (surface patterns, psychological architecture, rhythms, syntax) into JSON profiles and markdown reports. | Skill | 28 | 1 | 2026-11-20 | 34.7 | Unverified |
+| [WriterDNA](https://github.com/liangjfblue/writer-dna) · License caution | Dual-track style distiller (persona track and craft track) that builds a traceable style wiki from samples and compiles a personal writing Skill with runtime feedback overrides. | Skill distiller | 121 | 0 | 2026-04-13 | 18.3 | Unverified |
 | [Style Alchemy](https://github.com/snowmays/style-alchemy) | Normalizes writing samples and distills five universal dimensions plus channel increments into a readable report, machine-readable style_profile.yaml, and a generated write-as Skill. | Skill package | 50 | 0 | 2026-05-15 | 16.0 | MIT |
 | [ai-novel-workspace](https://github.com/cminn10/ai-novel-workspace) | Platform-agnostic AI novel workspace that extracts style guides across 9 general and 7 Chinese-specific dimensions, pairing a 4-tier rule hierarchy with consistency verification. | Workspace and Skill | 12 | 0 | 2026-02-25 | 9.9 | MIT |
 | [style-extract-skill](https://github.com/atifmanzoorali/style-extract-skill) · License caution | Sample-free writing-voice extractor using a 15-question, 5-block editorial interview to output behavioral tone rules, a writer portrait, and an explicit Never Do This ban list. | Skill | 0 | 0 | 2026-05-13 | 2.3 | Unverified |
@@ -111,28 +111,28 @@ Within each category, projects are grouped by maintenance tier first, then ranke
 
 | Project | Purpose | Form | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) ★ | Diagnoses and rewrites templated AI style, with detect-only and in-place edit modes. | Agent Skill / checker | 6,700 | 363 | 2026-12-13 | 88.8 | MIT |
-| [Humanizer](https://github.com/blader/humanizer) | Checks and rewrites text against common AI writing features. | English polishing Skill | 80,174 | 77 | 2026-12-13 | 88.7 | MIT |
-| [Humanize KR (im-not-ai)](https://github.com/epoko77-ai/im-not-ai) | Korean CLI skill that detects and rewrites translationese and mechanical parallelism across 10 categories and 85 sub-patterns without altering facts or numbers. | Korean humanizer CLI Skill | 7,045 | 192 | 2026-12-09 | 84.3 | MIT |
-| [Sepia](https://github.com/Nanako0129/sepia) ★ | Repairs novel narrative structure before touching wording; rules for other genres apply by occasion. | Agent Skill | 4,091 | 254 | 2026-12-05 | 83.0 | MIT |
-| [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer) | Two-pass rewrite: first strip the 26 AI tells from Wikipedia's Signs of AI writing list, then rebuild the sentences toward ASD-STE100 controlled English. | English rewrite Skill | 1,386 | 14 | 2026-11-24 | 60.6 | MIT |
-| [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | Simplified Chinese humanizer skill that restructures phrasing to remove mechanical formulas and translationese while keeping facts, tone, and author voice intact. | Simplified-Chinese rewrite Skill | 1,089 | 12 | 2026-11-30 | 60.3 | MIT |
-| [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | An agent skill that makes LLMs write docs and replies in ASD-STE100 controlled English: short sentences, active voice, one meaning per word, plain by default and strict on request. | Controlled-English writing Skill | 4,866 | 6 | 2026-11-10 | 57.8 | MIT |
-| [Humanizer-zh](https://github.com/op7418/Humanizer-zh) | Identifies and revises mechanical, vague AI expression patterns using Chinese-language rules. | Chinese polishing Skill | 24,892 | 1 | 2026-09-23 | 49.2 | MIT |
-| [qifeng-writing](https://github.com/Yuriloll/qifeng-writing) ★ | Diagnoses factual, structural, narrative and language issues in Chinese posts and articles. | Chinese-writing Skill | 42 | 0 | 2026-08-31 | 20.9 | MIT |
+| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) ★ | Diagnoses and rewrites templated AI style, with detect-only and in-place edit modes. | Agent Skill / checker | 6,716 | 366 | 2026-12-13 | 88.7 | MIT |
+| [Humanizer](https://github.com/blader/humanizer) | Checks and rewrites text against common AI writing features. | English polishing Skill | 80,626 | 77 | 2026-12-13 | 88.4 | MIT |
+| [Humanize KR (im-not-ai)](https://github.com/epoko77-ai/im-not-ai) | Korean CLI skill that detects and rewrites translationese and mechanical parallelism across 10 categories and 85 sub-patterns without altering facts or numbers. | Korean humanizer CLI Skill | 7,063 | 192 | 2026-12-09 | 84.0 | MIT |
+| [Sepia](https://github.com/Nanako0129/sepia) ★ | Repairs novel narrative structure before touching wording; rules for other genres apply by occasion. | Agent Skill | 4,096 | 250 | 2026-12-05 | 82.6 | MIT |
+| [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | Simplified Chinese humanizer skill that restructures phrasing to remove mechanical formulas and translationese while keeping facts, tone, and author voice intact. | Simplified-Chinese rewrite Skill | 1,104 | 16 | 2026-12-14 | 65.2 | MIT |
+| [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer) | Two-pass rewrite: first strip the 26 AI tells from Wikipedia's Signs of AI writing list, then rebuild the sentences toward ASD-STE100 controlled English. | English rewrite Skill | 1,392 | 14 | 2026-11-24 | 60.4 | MIT |
+| [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | An agent skill that makes LLMs write docs and replies in ASD-STE100 controlled English: short sentences, active voice, one meaning per word, plain by default and strict on request. | Controlled-English writing Skill | 4,877 | 6 | 2026-11-10 | 57.6 | MIT |
+| [Humanizer-zh](https://github.com/op7418/Humanizer-zh) | Identifies and revises mechanical, vague AI expression patterns using Chinese-language rules. | Chinese polishing Skill | 24,972 | 1 | 2026-09-23 | 49.1 | MIT |
+| [qifeng-writing](https://github.com/Yuriloll/qifeng-writing) ★ | Diagnoses factual, structural, narrative and language issues in Chinese posts and articles. | Chinese-writing Skill | 42 | 0 | 2026-08-31 | 20.8 | MIT |
 | [llmlint](https://github.com/notnotype/llmlint) | Scans writing traces with rules, providing locatable issues for revision. | Text rule linter | 13 | 0 | 2026-08-15 | 15.7 | AGPL-3.0 |
 
 ### Screenplays, short-drama adaptation and film narration
 
 | Project | Purpose | Form | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [drama-skills](https://github.com/zenstory-ai/drama-skills) | Organizes creation around short-drama story development, scripts, assets and storyboards. | Short-drama skill pack | 5,714 | 132 | 2026-12-09 | 81.4 | MIT |
-| [shuohao-skills](https://github.com/eternityspring/shuohao-skills) ★ | Seven short-drama production skills: novel-outline adaptation plans, novel-characters bibles, novel-art scene and prop bibles, novel-script screenplays, novel-staging opening blocking and novel-storyboard shot lists, plus standalone character-refs, which actually generates character reference images. | Short-drama production skill pack | 7,684 | 48 | 2026-12-09 | 76.8 | Apache-2.0 |
-| [Story Architect (starc)](https://github.com/story-apps/starc) | Cross-platform C++/Qt screenwriting and story environment by the KIT Scenarist team, supporting scripts, novels, corkboard planning, Fountain, and Final Draft interchange. | Cross-platform screenwriting & story desktop app | 448 | 147 | 2026-12-12 | 74.1 | GPL-3.0 |
-| [screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | Collection of 27 agentskills.io-compatible skills for screenwriting, television writing, and dramaturgy usable from Claude Code and OpenAI Codex. | Screenwriting & dramaturgy Agent Skills | 2,333 | 9 | 2026-11-24 | 60.1 | MIT |
-| [juben / ai-juben](https://github.com/VanGong1999/juben) ★ | Assists film planning, screenplay creation and evaluation through professional agent workflows. | Screenplay agent platform | 199 | 7 | 2026-11-22 | 49.8 | MIT |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) ★ | Guides an agent to drive a CLI for film-narration production. | Companion CLI Skill | 3,492 | 0 | 2026-07-05 | 32.5 | MIT |
-| [ai-short-drama](https://github.com/Hao0321/ai-short-drama) | Plot design and screenplay creation skills for AI short dramas. | Screenwriting Skill | 93 | 0 | 2026-08-13 | 22.2 | MIT |
+| [drama-skills](https://github.com/zenstory-ai/drama-skills) | Organizes creation around short-drama story development, scripts, assets and storyboards. | Short-drama skill pack | 5,776 | 131 | 2026-12-09 | 81.1 | MIT |
+| [shuohao-skills](https://github.com/eternityspring/shuohao-skills) ★ | Seven short-drama production skills: novel-outline adaptation plans, novel-characters bibles, novel-art scene and prop bibles, novel-script screenplays, novel-staging opening blocking and novel-storyboard shot lists, plus standalone character-refs, which actually generates character reference images. | Short-drama production skill pack | 7,710 | 49 | 2026-12-14 | 78.0 | Apache-2.0 |
+| [Story Architect (starc)](https://github.com/story-apps/starc) | Cross-platform C++/Qt screenwriting and story environment by the KIT Scenarist team, supporting scripts, novels, corkboard planning, Fountain, and Final Draft interchange. | Cross-platform screenwriting & story desktop app | 448 | 146 | 2026-12-12 | 73.8 | GPL-3.0 |
+| [screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | Collection of 27 agentskills.io-compatible skills for screenwriting, television writing, and dramaturgy usable from Claude Code and OpenAI Codex. | Screenwriting & dramaturgy Agent Skills | 2,344 | 8 | 2026-11-24 | 59.3 | MIT |
+| [juben / ai-juben](https://github.com/VanGong1999/juben) ★ | Assists film planning, screenplay creation and evaluation through professional agent workflows. | Screenplay agent platform | 200 | 7 | 2026-11-22 | 49.6 | MIT |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) ★ | Guides an agent to drive a CLI for film-narration production. | Companion CLI Skill | 3,495 | 0 | 2026-07-05 | 32.5 | MIT |
+| [ai-short-drama](https://github.com/Hao0321/ai-short-drama) | Plot design and screenplay creation skills for AI short dramas. | Screenwriting Skill | 93 | 0 | 2026-08-13 | 22.1 | MIT |
 
 ### Creative writing evaluation tools
 
