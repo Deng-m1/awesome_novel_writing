@@ -1,60 +1,60 @@
 repo,name,category,form,seed,license,license_status,stars,commits_30d,commits_90d,last_commit_at,maintenance_tier,score,as_of
-conorbronsdon/avoid-ai-writing,avoid-ai-writing,revision,Agent Skill / 检查工具,True,MIT,verified,6755,134,352,2026-12-16T10:43:35Z,0,88.64,2026-12-16T12:49:52+00:00
-ExplosiveCoderflome/AI-Novel-Writing-Assistant,Biz Novel Studio,workspace,桌面 / 自托管工作台,True,AGPL-3.0 + 商用附加说明,custom,3722,570,1151,2026-12-16T08:40:05Z,0,88.52,2026-12-16T12:49:52+00:00
-EthanYoQ/Pagekin,书童 Pagekin,workspace,桌面应用,True,GPL-3.0,verified,3354,3546,7380,2026-12-16T11:42:41Z,0,88.19,2026-12-16T12:49:52+00:00
-blader/humanizer,Humanizer,revision,英文润色 Skill,False,MIT,verified,81305,32,77,2026-12-13T07:48:25Z,0,87.93,2026-12-16T12:49:52+00:00
-epoko77-ai/im-not-ai,Humanize KR (im-not-ai),revision,韩文去 AI 味 CLI Skill,False,MIT,verified,7091,99,194,2026-12-15T13:57:43Z,0,85.23,2026-12-16T12:49:52+00:00
-zenstory-ai/oh-story-claudecode,Oh Story,skills,Agent 技能包,False,MIT,verified,9473,38,140,2026-12-15T15:36:08Z,0,84.43,2026-12-16T12:49:52+00:00
-saga-soft/novelWriter,novelWriter,workspace,桌面应用（Markdown 式纯文本）,False,GPL-3.0,verified,3285,55,505,2026-12-01T21:46:41Z,0,84.38,2026-12-16T12:49:52+00:00
-yuanbw2025/storyforge,StoryForge 故事熔炉,workspace,创作工作台,False,MIT,verified,1094,3180,5281,2026-12-16T10:25:37Z,0,84.29,2026-12-16T12:49:52+00:00
-notnotype/neuro-book,NeuroBook,workspace,创作 IDE / 预览版,False,AGPL-3.0,verified,855,6562,12277,2026-12-15T12:56:50Z,0,83.18,2026-12-16T12:49:52+00:00
-Narcooo/inkos,InkOS,automation,创作 Agent / 工作台,True,AGPL-3.0,verified,11775,6,103,2026-12-13T06:29:05Z,0,82.83,2026-12-16T12:49:52+00:00
-looplj/reveric,Reveric 幻界,workspace,本地优先桌面创作工作台,True,AGPL-3.0 + Section 7 署名要求,custom,1192,194,379,2026-12-15T12:00:59Z,0,82.77,2026-12-16T12:49:52+00:00
-zenstory-ai/drama-skills,drama-skills,screenplay,短剧技能包,False,MIT,verified,5868,28,133,2026-12-15T11:50:51Z,0,82.44,2026-12-16T12:49:52+00:00
-Nanako0129/sepia,Sepia,revision,Agent Skill,True,MIT,verified,4102,23,218,2026-12-05T17:27:45Z,0,81.42,2026-12-16T12:49:52+00:00
-sigpanic/goink,Goink,workspace,桌面应用,False,AGPL-3.0,verified,571,26,394,2026-12-14T12:22:23Z,0,80.17,2026-12-16T12:49:52+00:00
-alfredxw/denova,Denova,workspace,创作平台,True,Apache-2.0,verified,1095,49,290,2026-12-11T04:08:41Z,0,79.81,2026-12-16T12:49:52+00:00
-eternityspring/shuohao-skills,shuohao-skills,screenplay,短剧制作技能包,True,Apache-2.0,verified,7749,3,50,2026-12-16T03:22:09Z,0,78.14,2026-12-16T12:49:52+00:00
-AminBlg/SimpleEnglish,SimpleEnglish,revision,受控英语写作 Skill,False,MIT,verified,4890,37,46,2026-12-15T10:58:11Z,0,75.89,2026-12-16T12:49:52+00:00
-syrizelink/OpenFic,OpenFic,workspace,跨平台应用,False,Apache-2.0,verified,1343,17,91,2026-12-15T11:02:03Z,0,75.19,2026-12-16T12:49:52+00:00
-lujih/webnovel-writer-opencode,webnovel-writer-opencode,skills,OpenCode 移植 / 扩展,False,GPL-3.0,verified,232,85,271,2026-12-14T16:27:25Z,0,74.99,2026-12-16T12:49:52+00:00
-PenglongHuang/chinese-novelist-skill,chinese-novelist,skills,Agent Skill,True,MIT,verified,6435,20,54,2026-12-04T15:22:21Z,0,74.94,2026-12-16T12:49:52+00:00
-story-apps/starc,Story Architect (starc),screenplay,跨平台桌面编剧与故事软件,False,GPL-3.0,verified,448,62,146,2026-12-16T07:23:22Z,0,74.25,2026-12-16T12:49:52+00:00
-lingfengQAQ/webnovel-writer,webnovel-writer,skills,Agent 插件 / 技能,False,GPL-3.0,verified,8216,10,25,2026-12-14T11:54:31Z,0,74.1,2026-12-16T12:49:52+00:00
-LiPu-jpg/Openwrite,Openwrite,automation,创作引擎,False,Apache-2.0,verified,1118,13,164,2026-11-27T04:09:07Z,0,73.3,2026-12-16T12:49:52+00:00
-zenstory-ai/oh-story-dsh,Oh Story DSH,skills,可视化创作插件（DeepSeek Harness）,False,MIT,verified,909,14,49,2026-12-13T19:18:26Z,0,69.95,2026-12-16T12:49:52+00:00
-LifelongLazyLearner/qu-ai-wei,去 AI 味 qu-ai-wei,revision,简体中文改写 Skill,False,MIT,verified,1122,16,16,2026-12-14T06:40:04Z,0,64.74,2026-12-16T12:49:52+00:00
-GLFzr/QianBi-Novel,千笔一文 QianBi-Novel,skills,门控共写流水线工作台（桌面端）,False,MIT,verified,54,3,197,2026-11-23T16:55:31Z,0,63.1,2026-12-16T12:49:52+00:00
-yilujian/easy-writing,易创 easy-writing,workspace,桌面应用,True,AGPL-3.0,verified,1045,3,16,2026-12-08T08:18:10Z,0,62.93,2026-12-16T12:49:52+00:00
-bbaz123/novel-studio,Novel Studio,workspace,本地 Web 工作台,False,MIT,verified,10,9,149,2026-12-14T09:00:19Z,0,60.95,2026-12-16T12:49:52+00:00
-Dodaios/ste80-humanizer,STE80 Humanizer,revision,英文改写 Skill,False,MIT,verified,1407,5,14,2026-11-24T17:04:47Z,0,60.05,2026-12-16T12:49:52+00:00
-jtydhr88/screenwriting-skills,screenwriting-skills,screenplay,编剧与戏剧构作 Agent Skills 集,False,MIT,verified,2354,6,8,2026-11-24T10:04:09Z,0,58.9,2026-12-16T12:49:52+00:00
-Ckokoski/Fibb,Fibb,automation,本地优先自主写作 Agent,False,MIT,verified,142,0,73,2026-11-02T11:39:41Z,0,56.8,2026-12-16T12:49:52+00:00
-YILING0013/AI_NovelGenerator,AI Novel Generator,workspace,本地工作台,False,AGPL-3.0,verified,6661,0,5,2026-11-05T07:39:01Z,0,56.49,2026-12-16T12:49:52+00:00
-VanGong1999/juben,juben / ai-juben,screenplay,剧本 Agent 平台,True,MIT,verified,203,4,9,2026-12-16T08:08:50Z,0,56.39,2026-12-16T12:49:52+00:00
-oscar-wang-xin/xin-skills,xin-skills 小说文风锁定,style,Skill 技能集,False,MIT,verified,56,27,30,2026-11-27T12:11:49Z,0,53.62,2026-12-16T12:49:52+00:00
-op7418/Humanizer-zh,Humanizer-zh,revision,中文润色 Skill,False,MIT,verified,25073,0,1,2026-09-23T02:24:26Z,0,48.88,2026-12-16T12:49:52+00:00
-heider-x/vela,Vela,workspace,桌面 IDE,False,GPL-3.0,verified,594,0,10,2026-10-19T09:48:06Z,0,48.8,2026-12-16T12:49:52+00:00
-iLearn-Lab/NovelClaw,NovelClaw,workspace,自托管工作台,False,MIT,verified,379,0,3,2026-10-12T09:36:56Z,0,40.57,2026-12-16T12:49:52+00:00
-shannhk/writing-voice-skill,Writing Voice Skill,style,Skill 技能,False,待核验,unverified,28,1,1,2026-11-20T12:18:23Z,0,34.32,2026-12-16T12:49:52+00:00
-usagifufu/FuFu-Novel-Writing,FuFu 小说创作助手,skills,WorkBuddy 技能包,False,待核验,unverified,5,0,8,2026-10-19T09:42:12Z,0,31.7,2026-12-16T12:49:52+00:00
-xin-yi33/-novel-writer-skill,Novel Writer Skill 小说写作助手,skills,Skill 技能包,False,MIT,verified,3,0,1,2026-09-18T04:00:29Z,0,17.98,2026-12-16T12:49:52+00:00
-NarratorAI-Studio/narrator-ai-cli-skill,Narrator AI CLI Skill,screenplay,CLI 配套 Skill,True,MIT,verified,3499,0,0,2026-07-05T14:10:20Z,1,32.4,2026-12-16T12:49:52+00:00
-xiaoshengxianjun/51mazi,51mazi 我要码字,workspace,桌面应用,False,MIT,verified,520,0,0,2026-08-31T15:01:15Z,1,29.36,2026-12-16T12:49:52+00:00
-FlickeringLamp/ai-novelist,青烛 ai-novelist,workspace,桌面创作工具,False,MIT,verified,227,0,0,2026-07-25T09:14:13Z,1,23.9,2026-12-16T12:49:52+00:00
-LAY-lgtm/novel-writing-framework,novel-writing-framework,skills,方法论 / Agent 技能,True,MIT,verified,287,0,0,2026-05-31T13:05:38Z,1,22.41,2026-12-16T12:49:52+00:00
-Hao0321/ai-short-drama,ai-short-drama,screenplay,编剧 Skill,False,MIT,verified,93,0,0,2026-08-13T09:24:39Z,1,22.01,2026-12-16T12:49:52+00:00
-Yuriloll/qifeng-writing,qifeng-writing,revision,中文写作 Skill,True,MIT,verified,42,0,0,2026-08-31T06:41:53Z,1,20.66,2026-12-16T12:49:52+00:00
-liangjfblue/writer-dna,WriterDNA,style,Skill 蒸馏工具,False,待核验,unverified,121,0,0,2026-04-13T13:02:54Z,1,18.3,2026-12-16T12:49:52+00:00
-jiaw-Zh/long-novel-writer,long-novel-writer,skills,长篇写作 Skill,False,待核验,unverified,96,0,0,2026-05-15T00:47:17Z,1,18.17,2026-12-16T12:49:52+00:00
-snowmays/style-alchemy,写作风格炼金术 Style Alchemy,style,Skill 技能包,False,MIT,verified,50,0,0,2026-05-15T05:11:25Z,1,15.95,2026-12-16T12:49:52+00:00
-notnotype/llmlint,llmlint,revision,文本规则检查器,False,AGPL-3.0,verified,13,0,0,2026-08-15T04:27:11Z,1,15.52,2026-12-16T12:49:52+00:00
-giapnguyen74/xnovelist,xnovelist,workspace,浏览器本地应用,False,MIT,verified,13,0,0,2026-06-08T14:28:12Z,1,12.17,2026-12-16T12:49:52+00:00
-cminn10/ai-novel-workspace,ai-novel-workspace,style,工作区与 Skill,False,MIT,verified,12,0,0,2026-02-25T13:08:15Z,1,9.87,2026-12-16T12:49:52+00:00
-Dankular/Storyteller,novel-harness / Storyteller,automation,写作 Harness,False,待核验,unverified,0,0,0,2026-09-12T14:43:59Z,1,8.71,2026-12-16T12:49:52+00:00
-MXD706/agnes,Agnes Creative OS,workspace,本地工作台,False,待核验,unverified,3,0,0,2026-05-27T03:33:30Z,1,7.43,2026-12-16T12:49:52+00:00
-AxolDad/novelist,Novelist Agent,automation,Agent 系统 / Alpha,False,待核验,unverified,2,0,0,2026-01-06T17:22:52Z,1,4.37,2026-12-16T12:49:52+00:00
-atifmanzoorali/style-extract-skill,style-extract-skill,style,Skill 技能,False,待核验,unverified,0,0,0,2026-05-13T04:31:02Z,1,2.23,2026-12-16T12:49:52+00:00
-MaoXiaoYuZ/Long-Novel-GPT,Long-Novel-GPT,automation,长篇生成器 / Agent,False,待核验,unverified,1266,0,0,2025-11-05T03:18:41Z,2,25.1,2026-12-16T12:49:52+00:00
-Doriandarko/kimi-writer,Kimi Writing Agent,automation,CLI / Agent,False,MIT + 商用署名条款,custom,598,0,0,2025-11-08T18:48:31Z,2,22.5,2026-12-16T12:49:52+00:00
-EQ-bench/longform-writing-bench,Longform Writing Bench,evaluation,研究 / 评测工具,False,待核验,unverified,50,0,0,2025-10-26T00:55:18Z,2,13.9,2026-12-16T12:49:52+00:00
+conorbronsdon/avoid-ai-writing,avoid-ai-writing,revision,Agent Skill / 检查工具,True,MIT,verified,6769,131,352,2026-12-16T10:43:35Z,0,88.43,2026-12-17T07:41:48+00:00
+ExplosiveCoderflome/AI-Novel-Writing-Assistant,Biz Novel Studio,workspace,桌面 / 自托管工作台,True,AGPL-3.0 + 商用附加说明,custom,3726,567,1146,2026-12-16T08:40:05Z,0,88.31,2026-12-17T07:41:48+00:00
+EthanYoQ/Pagekin,书童 Pagekin,workspace,桌面应用,True,GPL-3.0,verified,3378,3590,7422,2026-12-17T05:06:54Z,0,88.2,2026-12-17T07:41:48+00:00
+blader/humanizer,Humanizer,revision,英文润色 Skill,False,MIT,verified,81598,32,77,2026-12-13T07:48:25Z,0,87.74,2026-12-17T07:41:48+00:00
+epoko77-ai/im-not-ai,Humanize KR (im-not-ai),revision,韩文去 AI 味 CLI Skill,False,MIT,verified,7106,91,194,2026-12-15T13:57:43Z,0,85.02,2026-12-17T07:41:48+00:00
+zenstory-ai/oh-story-claudecode,Oh Story,skills,Agent 技能包,False,MIT,verified,9493,39,141,2026-12-16T13:07:38Z,0,84.51,2026-12-17T07:41:48+00:00
+saga-soft/novelWriter,novelWriter,workspace,桌面应用（Markdown 式纯文本）,False,GPL-3.0,verified,3285,51,505,2026-12-01T21:46:41Z,0,84.2,2026-12-17T07:41:48+00:00
+yuanbw2025/storyforge,StoryForge 故事熔炉,workspace,创作工作台,False,MIT,verified,1094,3178,5282,2026-12-16T13:29:24Z,0,84.11,2026-12-17T07:41:48+00:00
+looplj/reveric,Reveric 幻界,workspace,本地优先桌面创作工作台,True,AGPL-3.0 + Section 7 署名要求,custom,1196,206,392,2026-12-16T15:21:04Z,0,83.07,2026-12-17T07:41:48+00:00
+notnotype/neuro-book,NeuroBook,workspace,创作 IDE / 预览版,False,AGPL-3.0,verified,858,6440,12271,2026-12-15T12:56:50Z,0,82.98,2026-12-17T07:41:48+00:00
+Narcooo/inkos,InkOS,automation,创作 Agent / 工作台,True,AGPL-3.0,verified,11782,6,103,2026-12-13T06:29:05Z,0,82.62,2026-12-17T07:41:48+00:00
+zenstory-ai/drama-skills,drama-skills,screenplay,短剧技能包,False,MIT,verified,5888,30,135,2026-12-16T13:05:17Z,0,82.6,2026-12-17T07:41:48+00:00
+Nanako0129/sepia,Sepia,revision,Agent Skill,True,MIT,verified,4105,23,176,2026-12-05T17:27:45Z,0,80.03,2026-12-17T07:41:48+00:00
+sigpanic/goink,Goink,workspace,桌面应用,False,AGPL-3.0,verified,570,26,392,2026-12-14T12:22:23Z,0,79.92,2026-12-17T07:41:48+00:00
+alfredxw/denova,Denova,workspace,创作平台,True,Apache-2.0,verified,1097,49,278,2026-12-11T04:08:41Z,0,79.38,2026-12-17T07:41:48+00:00
+eternityspring/shuohao-skills,shuohao-skills,screenplay,短剧制作技能包,True,Apache-2.0,verified,7759,3,50,2026-12-16T03:22:09Z,0,77.93,2026-12-17T07:41:48+00:00
+AminBlg/SimpleEnglish,SimpleEnglish,revision,受控英语写作 Skill,False,MIT,verified,4896,37,46,2026-12-15T10:58:11Z,0,75.68,2026-12-17T07:41:48+00:00
+syrizelink/OpenFic,OpenFic,workspace,跨平台应用,False,Apache-2.0,verified,1342,18,92,2026-12-17T03:15:21Z,0,75.49,2026-12-17T07:41:48+00:00
+PenglongHuang/chinese-novelist-skill,chinese-novelist,skills,Agent Skill,True,MIT,verified,6459,20,54,2026-12-04T15:22:21Z,0,74.76,2026-12-17T07:41:48+00:00
+lujih/webnovel-writer-opencode,webnovel-writer-opencode,skills,OpenCode 移植 / 扩展,False,GPL-3.0,verified,232,85,266,2026-12-14T16:27:25Z,0,74.67,2026-12-17T07:41:48+00:00
+lingfengQAQ/webnovel-writer,webnovel-writer,skills,Agent 插件 / 技能,False,GPL-3.0,verified,8220,10,25,2026-12-14T11:54:31Z,0,73.89,2026-12-17T07:41:48+00:00
+story-apps/starc,Story Architect (starc),screenplay,跨平台桌面编剧与故事软件,False,GPL-3.0,verified,448,62,142,2026-12-16T07:23:22Z,0,73.88,2026-12-17T07:41:48+00:00
+LiPu-jpg/Openwrite,Openwrite,automation,创作引擎,False,Apache-2.0,verified,1118,13,164,2026-11-27T04:09:07Z,0,73.12,2026-12-17T07:41:48+00:00
+zenstory-ai/oh-story-dsh,Oh Story DSH,skills,可视化创作插件（DeepSeek Harness）,False,MIT,verified,912,14,49,2026-12-13T19:18:26Z,0,69.75,2026-12-17T07:41:48+00:00
+LifelongLazyLearner/qu-ai-wei,去 AI 味 qu-ai-wei,revision,简体中文改写 Skill,False,MIT,verified,1136,18,18,2026-12-17T01:06:42Z,0,65.95,2026-12-17T07:41:48+00:00
+yilujian/easy-writing,易创 easy-writing,workspace,桌面应用,True,AGPL-3.0,verified,1046,3,16,2026-12-08T08:18:10Z,0,62.74,2026-12-17T07:41:48+00:00
+GLFzr/QianBi-Novel,千笔一文 QianBi-Novel,skills,门控共写流水线工作台（桌面端）,False,MIT,verified,54,3,167,2026-11-23T16:55:31Z,0,62.0,2026-12-17T07:41:48+00:00
+bbaz123/novel-studio,Novel Studio,workspace,本地 Web 工作台,False,MIT,verified,10,9,147,2026-12-14T09:00:19Z,0,60.66,2026-12-17T07:41:48+00:00
+Dodaios/ste80-humanizer,STE80 Humanizer,revision,英文改写 Skill,False,MIT,verified,1415,5,14,2026-11-24T17:04:47Z,0,59.9,2026-12-17T07:41:48+00:00
+jtydhr88/screenwriting-skills,screenwriting-skills,screenplay,编剧与戏剧构作 Agent Skills 集,False,MIT,verified,2361,6,8,2026-11-24T10:04:09Z,0,58.74,2026-12-17T07:41:48+00:00
+Ckokoski/Fibb,Fibb,automation,本地优先自主写作 Agent,False,MIT,verified,142,0,73,2026-11-02T11:39:41Z,0,56.67,2026-12-17T07:41:48+00:00
+YILING0013/AI_NovelGenerator,AI Novel Generator,workspace,本地工作台,False,AGPL-3.0,verified,6668,0,5,2026-11-05T07:39:01Z,0,56.36,2026-12-17T07:41:48+00:00
+VanGong1999/juben,juben / ai-juben,screenplay,剧本 Agent 平台,True,MIT,verified,203,4,9,2026-12-16T08:08:50Z,0,56.17,2026-12-17T07:41:48+00:00
+oscar-wang-xin/xin-skills,xin-skills 小说文风锁定,style,Skill 技能集,False,MIT,verified,56,27,30,2026-11-27T12:11:49Z,0,53.44,2026-12-17T07:41:48+00:00
+op7418/Humanizer-zh,Humanizer-zh,revision,中文润色 Skill,False,MIT,verified,25106,0,1,2026-09-23T02:24:26Z,0,48.8,2026-12-17T07:41:48+00:00
+heider-x/vela,Vela,workspace,桌面 IDE,False,GPL-3.0,verified,593,0,10,2026-10-19T09:48:06Z,0,48.68,2026-12-17T07:41:48+00:00
+iLearn-Lab/NovelClaw,NovelClaw,workspace,自托管工作台,False,MIT,verified,379,0,3,2026-10-12T09:36:56Z,0,40.46,2026-12-17T07:41:48+00:00
+shannhk/writing-voice-skill,Writing Voice Skill,style,Skill 技能,False,待核验,unverified,29,1,1,2026-11-20T12:18:23Z,0,34.28,2026-12-17T07:41:48+00:00
+usagifufu/FuFu-Novel-Writing,FuFu 小说创作助手,skills,WorkBuddy 技能包,False,待核验,unverified,5,0,8,2026-10-19T09:42:12Z,0,31.59,2026-12-17T07:41:48+00:00
+NarratorAI-Studio/narrator-ai-cli-skill,Narrator AI CLI Skill,screenplay,CLI 配套 Skill,True,MIT,verified,3502,0,0,2026-07-05T14:10:20Z,1,32.36,2026-12-17T07:41:48+00:00
+xiaoshengxianjun/51mazi,51mazi 我要码字,workspace,桌面应用,False,MIT,verified,519,0,0,2026-08-31T15:01:15Z,1,29.28,2026-12-17T07:41:48+00:00
+FlickeringLamp/ai-novelist,青烛 ai-novelist,workspace,桌面创作工具,False,MIT,verified,227,0,0,2026-07-25T09:14:13Z,1,23.86,2026-12-17T07:41:48+00:00
+LAY-lgtm/novel-writing-framework,novel-writing-framework,skills,方法论 / Agent 技能,True,MIT,verified,286,0,0,2026-05-31T13:05:38Z,1,22.38,2026-12-17T07:41:48+00:00
+Hao0321/ai-short-drama,ai-short-drama,screenplay,编剧 Skill,False,MIT,verified,93,0,0,2026-08-13T09:24:39Z,1,21.95,2026-12-17T07:41:48+00:00
+Yuriloll/qifeng-writing,qifeng-writing,revision,中文写作 Skill,True,MIT,verified,42,0,0,2026-08-31T06:41:53Z,1,20.59,2026-12-17T07:41:48+00:00
+liangjfblue/writer-dna,WriterDNA,style,Skill 蒸馏工具,False,待核验,unverified,121,0,0,2026-04-13T13:02:54Z,1,18.28,2026-12-17T07:41:48+00:00
+jiaw-Zh/long-novel-writer,long-novel-writer,skills,长篇写作 Skill,False,待核验,unverified,96,0,0,2026-05-15T00:47:17Z,1,18.15,2026-12-17T07:41:48+00:00
+snowmays/style-alchemy,写作风格炼金术 Style Alchemy,style,Skill 技能包,False,MIT,verified,50,0,0,2026-05-15T05:11:25Z,1,15.93,2026-12-17T07:41:48+00:00
+notnotype/llmlint,llmlint,revision,文本规则检查器,False,AGPL-3.0,verified,13,0,0,2026-08-15T04:27:11Z,1,15.46,2026-12-17T07:41:48+00:00
+xin-yi33/-novel-writer-skill,Novel Writer Skill 小说写作助手,skills,Skill 技能包,False,MIT,verified,3,0,0,2026-09-18T04:00:29Z,1,14.0,2026-12-17T07:41:48+00:00
+giapnguyen74/xnovelist,xnovelist,workspace,浏览器本地应用,False,MIT,verified,13,0,0,2026-06-08T14:28:12Z,1,12.14,2026-12-17T07:41:48+00:00
+cminn10/ai-novel-workspace,ai-novel-workspace,style,工作区与 Skill,False,MIT,verified,12,0,0,2026-02-25T13:08:15Z,1,9.86,2026-12-17T07:41:48+00:00
+Dankular/Storyteller,novel-harness / Storyteller,automation,写作 Harness,False,待核验,unverified,0,0,0,2026-09-12T14:43:59Z,1,8.63,2026-12-17T07:41:48+00:00
+MXD706/agnes,Agnes Creative OS,workspace,本地工作台,False,待核验,unverified,3,0,0,2026-05-27T03:33:30Z,1,7.4,2026-12-17T07:41:48+00:00
+AxolDad/novelist,Novelist Agent,automation,Agent 系统 / Alpha,False,待核验,unverified,2,0,0,2026-01-06T17:22:52Z,1,4.36,2026-12-17T07:41:48+00:00
+atifmanzoorali/style-extract-skill,style-extract-skill,style,Skill 技能,False,待核验,unverified,0,0,0,2026-05-13T04:31:02Z,1,2.21,2026-12-17T07:41:48+00:00
+MaoXiaoYuZ/Long-Novel-GPT,Long-Novel-GPT,automation,长篇生成器 / Agent,False,待核验,unverified,1264,0,0,2025-11-05T03:18:41Z,2,25.09,2026-12-17T07:41:48+00:00
+Doriandarko/kimi-writer,Kimi Writing Agent,automation,CLI / Agent,False,MIT + 商用署名条款,custom,598,0,0,2025-11-08T18:48:31Z,2,22.5,2026-12-17T07:41:48+00:00
+EQ-bench/longform-writing-bench,Longform Writing Bench,evaluation,研究 / 评测工具,False,待核验,unverified,51,0,0,2025-10-26T00:55:18Z,2,13.97,2026-12-17T07:41:48+00:00
