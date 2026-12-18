@@ -424,5 +424,12 @@
     "boundary": "गुणवत्ता और स्मृति नियमों का पालन होस्ट Agent और मॉडल क्षमता पर निर्भर है; प्लेटफ़ॉर्म अपलोड वैकल्पिक MCP चरण है।",
     "license_label": "MIT",
     "license_note": "GitHub द्वारा SPDX पहचान।"
+  },
+  "deepseek-ai/deepseek-harness": {
+    "description": "DeepSeek का आधिकारिक `dsh-prose-standard` Skill, deepseek-harness रिपॉज़िटरी के अंदर: रेपो दस्तावेज़, JSDoc/कोड कमेंट, टेस्ट नोट्स, README, Agent Notes, prompts और UI टेक्स्ट के लिए संपादकीय मानक व समीक्षा प्रवाह, जो हर contract proposition को सुरक्षित रखता है और reasoning transcripts, दोहराव व सजावट हटाता है।",
+    "form": "रिपॉज़िटरी-स्तरीय prose-standard Agent Skill",
+    "boundary": "इसका वास्तविक दायरा deepseek-harness रिपॉज़िटरी के भीतर तकनीकी लेखन और कोड कमेंट है, सामान्य चीनी गद्य से AI-स्वाद हटाने या कथा-संपादन का उपकरण नहीं; SKILL.md स्पष्ट scope माँगता है, डिफ़ॉल्ट रूप से vendor/ और आर्काइव Agent Notes को बाहर रखता है, और रेपो के AGENTS.md, दस्तावेज़ पथों व सत्यापन स्क्रिप्ट से बंधा है, इसलिए उपन्यास गद्य पर सीधे लागू नहीं होता। पोस्ट का सुझाव कि मानक को Agent को देकर व्यक्तिगत de-AI-flavor Skill बनवाया जाए, एक द्वितीयक adaptation prompt है, रेपो की आधिकारिक सुविधा नहीं, और उसका प्रभाव असत्यापित है। Skill स्वयं को guidance, not a script/checklist बताता है और स्वचालित detector नहीं देता; इसके लिए host Agent चाहिए। MIT रेपो कोड को कवर करता है; उदाहरण और तृतीय-पक्ष सामग्री अपनी शर्तें रखते हैं।",
+    "license_label": "MIT",
+    "license_note": "रिपॉज़िटरी की रूट LICENSE MIT है (Copyright 2026 DeepSeek), GitHub SPDX से मेल खाती है; उदाहरण और तृतीय-पक्ष सामग्री अपनी शर्तें रखते हैं।"
   }
 }

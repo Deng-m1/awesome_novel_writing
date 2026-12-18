@@ -423,5 +423,12 @@
     "boundary": "La aplicación de calidad y memoria depende del cumplimiento del agente anfitrión; la carga a plataformas es opcional vía MCP.",
     "license_label": "MIT",
     "license_note": "Identificada vía SPDX de GitHub."
+  },
+  "deepseek-ai/deepseek-harness": {
+    "description": "Skill oficial `dsh-prose-standard` de DeepSeek dentro del repositorio deepseek-harness: un estándar editorial y flujo de revisión para documentación del repo, JSDoc/comentarios de código, notas de pruebas, README, Agent Notes, prompts y textos de UI que conserva toda proposición contractual y elimina transcripciones de razonamiento, repetición y decoración.",
+    "form": "Skill de agente de norma de prosa a nivel de repositorio",
+    "boundary": "Su alcance real es la escritura técnica y los comentarios de código dentro del repositorio deepseek-harness, no la edición general de prosa china para quitar sabor a IA ni la revisión de ficción; SKILL.md exige un scope explícito, excluye vendor/ y Agent Notes archivadas por defecto, y está atado al AGENTS.md, rutas de documentación y scripts de verificación del repo, así que no puede aplicarse directamente a prosa de novela. La sugerencia del post de entregar el estándar a un agente para destilar un Skill personal anti-sabor-IA es una adaptación secundaria, no una función oficial del repo, y su efecto no está verificado. El Skill se describe como guidance, no como script/checklist, y no ofrece detector automático; necesita un agente anfitrión. MIT cubre el código del repositorio; ejemplos y contenido de terceros mantienen sus condiciones.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT (Copyright 2026 DeepSeek), conforme al SPDX de GitHub; ejemplos y contenido de terceros mantienen sus condiciones."
   }
 }

@@ -1538,5 +1538,80 @@
       "source": "https://api.github.com/repos/xin-yi33/-novel-writer-skill/license",
       "note": "GitHub SPDX 识别。"
     }
+  },
+  {
+    "repo": "deepseek-ai/deepseek-harness",
+    "name": "DeepSeek Harness Prose Standard",
+    "category": "revision",
+    "form": "仓库级写作规范 Agent Skill",
+    "scope": "adjacent",
+    "description": "DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为仓库文档、JSDoc/代码注释、测试说明、README、Agent Notes、Prompt 与 UI 文案规定按契约保留完整命题、删除推理过程/重复/装饰的编辑规范与审查流程。",
+    "boundary": "实际对象是 deepseek-harness 仓库的技术写作与代码注释，不是通用中文散文去 AI 味或小说润色工具；SKILL.md 要求显式 `scope`、默认排除 `vendor/` 与归档 Agent Notes，并绑定该仓库的 AGENTS.md、文档路径与验证脚本，不能直接用于小说正文。帖子建议把规范交给 Agent 提炼成个人去 AI 味 Skill 属于二次改编提示，不是仓库官方功能，效果未验证。Skill 自述为 guidance, not a script/checklist，不提供自动检测；需宿主 Agent。MIT 覆盖仓库代码，示例与第三方内容另计。",
+    "seed": false,
+    "reviewed_at": "2026-12-17",
+    "evidence": [
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 3,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 8,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 16,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 22,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 38,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 58,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 63,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+        "line": 77,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/references/examples.md",
+        "line": 3,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3"
+      },
+      {
+        "path": ".agents/skills/dsh-prose-standard/references/examples.md",
+        "line": 13,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13"
+      },
+      {
+        "path": "LICENSE",
+        "line": 1,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1"
+      }
+    ],
+    "evidence_commit": "d87fa15ef2c744cab21b4684eb7bd3d882c36a39",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT（Copyright 2026 DeepSeek），与 GitHub SPDX 一致；示例与第三方内容另计。"
+    }
   }
 ]

@@ -423,5 +423,12 @@
     "boundary": "Quality and memory enforcement rely on host Agent compliance; optional platform-upload workflow uses MCP browser automation.",
     "license_label": "MIT",
     "license_note": "Identified via GitHub SPDX."
+  },
+  "deepseek-ai/deepseek-harness": {
+    "description": "DeepSeek's official `dsh-prose-standard` Skill inside the deepseek-harness repository: an editorial standard and review workflow for repo docs, JSDoc/code comments, test notes, READMEs, Agent Notes, prompts and UI copy that preserves every contract proposition while removing reasoning transcripts, repetition and decoration.",
+    "form": "Repository-level prose-standard Agent Skill",
+    "boundary": "Its actual scope is technical writing and code comments inside the deepseek-harness repository, not general Chinese prose de-AI-flavor editing or fiction revision; SKILL.md requires an explicit scope, excludes vendor/ and archived Agent Notes by default, and is tied to the repo's AGENTS.md, documentation paths and verification scripts, so it cannot be applied directly to novel prose. The post's suggestion to hand the standard to an agent to distill a personal de-AI-flavor Skill is a secondary adaptation prompt, not an official repo feature, and its effect is unverified. The Skill describes itself as guidance, not a script or checklist, and provides no automated detector; it needs a host Agent. MIT covers the repository code; examples and third-party content keep their own terms.",
+    "license_label": "MIT",
+    "license_note": "Repository root LICENSE is MIT (Copyright 2026 DeepSeek), matching GitHub SPDX; examples and third-party content keep their own terms."
   }
 }

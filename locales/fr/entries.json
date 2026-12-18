@@ -423,5 +423,12 @@
     "boundary": "L'application des critères dépend du respect des consignes par l'agent hôte ; la publication automatisée reste optionnelle via MCP.",
     "license_label": "MIT",
     "license_note": "Identifiée par GitHub via SPDX."
+  },
+  "deepseek-ai/deepseek-harness": {
+    "description": "Skill officiel `dsh-prose-standard` de DeepSeek dans le dépôt deepseek-harness : une norme éditoriale et un flux de revue pour la documentation du dépôt, JSDoc/commentaires de code, notes de test, README, Agent Notes, prompts et textes d'interface qui préserve chaque proposition contractuelle en supprimant transcriptions de raisonnement, répétitions et décoration.",
+    "form": "Skill d'agent de norme de prose à l'échelle du dépôt",
+    "boundary": "Son périmètre réel est l'écriture technique et les commentaires de code dans le dépôt deepseek-harness, pas l'édition générale de prose chinoise pour retirer le style IA ni la révision de fiction ; SKILL.md exige un scope explicite, exclut vendor/ et les Agent Notes archivées par défaut, et dépend de l'AGENTS.md, des chemins de documentation et des scripts de vérification du dépôt : il ne s'applique pas directement à la prose de roman. La suggestion du post de confier la norme à un agent pour en distiller un Skill personnel anti-style-IA est une adaptation secondaire, pas une fonction officielle du dépôt, et son effet n'est pas vérifié. Le Skill se présente comme guidance, not a script/checklist, et ne fournit aucun détecteur automatique ; il requiert un agent hôte. MIT couvre le code du dépôt ; exemples et contenus tiers gardent leurs conditions.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine du dépôt est MIT (Copyright 2026 DeepSeek), conforme au SPDX GitHub ; exemples et contenus tiers gardent leurs conditions."
   }
 }
