@@ -1613,5 +1613,30 @@
       "source": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE",
       "note": "仓库根 LICENSE 为 MIT（Copyright 2026 DeepSeek），与 GitHub SPDX 一致；示例与第三方内容另计。"
     }
+  },
+  {
+    "repo": "Deng-m1/maliang-deai",
+    "name": "maliang-deai",
+    "category": "revision",
+    "form": "Agent Skill / CLI / MCP Server",
+    "scope": "adjacent",
+    "description": "本地优先的 5 文体 AI 写作特征扫描与事实锚点核验工具，支持小说对话隔离与细节特征扫描，提供 Python CLI、Agent Skill 与独立 MCP Server。",
+    "boundary": "覆盖小说、文章、学术、营销、技术五类文体与中英日韩四语；本地扫描与 Fact-Lock 核验零密钥离线运行，中文长文改写 API 为可选云端能力。",
+    "seed": false,
+    "reviewed_at": "2026-12-20",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/Deng-m1/maliang-deai/blob/2f67321237349bdc5b08e034d40d69043db04aaf/README.md#L7"
+      }
+    ],
+    "evidence_commit": "2f67321237349bdc5b08e034d40d69043db04aaf",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://api.github.com/repos/Deng-m1/maliang-deai/license",
+      "note": "GitHub SPDX 识别；可选云端中文长文改写 API 服务条款另计。"
+    }
   }
 ]

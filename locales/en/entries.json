@@ -430,5 +430,12 @@
     "boundary": "Its actual scope is technical writing and code comments inside the deepseek-harness repository, not general Chinese prose de-AI-flavor editing or fiction revision; SKILL.md requires an explicit scope, excludes vendor/ and archived Agent Notes by default, and is tied to the repo's AGENTS.md, documentation paths and verification scripts, so it cannot be applied directly to novel prose. The post's suggestion to hand the standard to an agent to distill a personal de-AI-flavor Skill is a secondary adaptation prompt, not an official repo feature, and its effect is unverified. The Skill describes itself as guidance, not a script or checklist, and provides no automated detector; it needs a host Agent. MIT covers the repository code; examples and third-party content keep their own terms.",
     "license_label": "MIT",
     "license_note": "Repository root LICENSE is MIT (Copyright 2026 DeepSeek), matching GitHub SPDX; examples and third-party content keep their own terms."
+  },
+  "Deng-m1/maliang-deai": {
+    "description": "Local-first AI writing-pattern scanner and Fact-Lock anchor verifier across 5 domains (including fiction dialogue isolation), shipped as a Python CLI, Agent Skill, and standalone MCP Server.",
+    "form": "Agent Skill / CLI / MCP Server",
+    "boundary": "Covers fiction, articles, academic, marketing, and technical writing across ZH/EN/JA/KO; local scanning and Fact-Lock verification run offline with zero keys, while the Chinese long-form rewrite API is an optional cloud integration.",
+    "license_label": "MIT",
+    "license_note": "Identified via GitHub SPDX; optional cloud Chinese rewrite API is governed by separate service terms."
   }
 }

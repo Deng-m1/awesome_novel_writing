@@ -28,7 +28,7 @@ flowchart LR
 
 ## वर्तमान संग्रह
 
-**कुल 60 प्रोजेक्ट, 14 डी-डुप्लिकेट संदर्भ प्रोजेक्ट की पूर्ण कवरेज के साथ।** फ़ंक्शन सत्यापन: 2026-12-17; मीट्रिक स्नैपशॉट: `2026-12-20T06:58:06+00:00` (UTC)।
+**कुल 61 प्रोजेक्ट, 14 डी-डुप्लिकेट संदर्भ प्रोजेक्ट की पूर्ण कवरेज के साथ।** फ़ंक्शन सत्यापन: 2026-12-20; मीट्रिक स्नैपशॉट: `2026-12-20T12:04:07+00:00` (UTC)।
 
 हर श्रेणी में पहले मेंटेनेंस स्थिति के अनुसार लेयर बनती है, फिर star (40%), 90-दिन की कमिट गतिविधि (35%) और नवीनतम डिफ़ॉल्ट-ब्रांच कमिट (25%) से समग्र क्रम तय होता है। संग्रहित प्रोजेक्ट पीछे रखे जाते हैं। **मेंटेनेंस स्कोर उपन्यास की गुणवत्ता, साहित्यिक स्तर या वन-क्लिक-बुक पूर्णता की दर नहीं दर्शाता।**
 
@@ -42,7 +42,7 @@ flowchart LR
 | स्वचालित लेखन Agent और रचना इंजन | 7 | InkOS, Openwrite, Fibb |
 | दीर्घ-कृति लेखन स्किल और मेथडोलॉजी फ़्रेमवर्क | 10 | Oh Story, chinese-novelist, webnovel-writer-opencode |
 | शैली निष्कर्षण और लेखन-शैली मॉडलिंग | 6 | xin-skills नॉवेल स्टाइल लॉक, Writing Voice Skill, WriterDNA |
-| शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच | 11 | DeepSeek Harness Prose Standard, Humanizer, avoid-ai-writing |
+| शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच | 12 | DeepSeek Harness Prose Standard, Humanizer, avoid-ai-writing |
 | पटकथा, शॉर्ट ड्रामा रूपांतरण और फ़िल्मी व्याख्या | 7 | drama-skills, shuohao-skills, Story Architect (starc) |
 | रचनात्मक लेखन मूल्यांकन उपकरण | 1 | Longform Writing Bench |
 
@@ -50,20 +50,20 @@ flowchart LR
 
 | प्रोजेक्ट | उपयोग | रूप | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Biz Novel Studio](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) ★ · लाइसेंस नोटिस | विश्व, पात्र, अध्याय-वार लेखन और जाँच के इर्द-गिर्द पूरी उपन्यास-उत्पादन प्रक्रिया संगठित करता है। | डेस्कटॉप / सेल्फ़-होस्टेड वर्कबेंच | 3,765 | 1,145 | 2026-12-19 | 88.5 | AGPL-3.0 + वाणिज्यिक अतिरिक्त शर्तें |
-| [Pagekin](https://github.com/EthanYoQ/Pagekin) ★ | सेटिंग और अध्याय-ब्लूप्रिंट से लेकर मुख्य-पाठ, समीक्षा और संशोधन तक का दीर्घ-कृति लेखन वर्कबेंच। | डेस्कटॉप ऐप | 3,430 | 7,810 | 2026-12-19 | 88.2 | GPL-3.0 |
-| [StoryForge](https://github.com/yuanbw2025/storyforge) | उपन्यास-सृजन, कथा-रूपांतरण और इंटरैक्टिव अनुभव को कवर करने वाला local-first नैरेटिव टूल। | लेखन वर्कबेंच | 1,109 | 5,259 | 2026-12-20 | 84.3 | MIT |
+| [Biz Novel Studio](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) ★ · लाइसेंस नोटिस | विश्व, पात्र, अध्याय-वार लेखन और जाँच के इर्द-गिर्द पूरी उपन्यास-उत्पादन प्रक्रिया संगठित करता है। | डेस्कटॉप / सेल्फ़-होस्टेड वर्कबेंच | 3,767 | 1,145 | 2026-12-19 | 88.4 | AGPL-3.0 + वाणिज्यिक अतिरिक्त शर्तें |
+| [Pagekin](https://github.com/EthanYoQ/Pagekin) ★ | सेटिंग और अध्याय-ब्लूप्रिंट से लेकर मुख्य-पाठ, समीक्षा और संशोधन तक का दीर्घ-कृति लेखन वर्कबेंच। | डेस्कटॉप ऐप | 3,439 | 7,816 | 2026-12-20 | 88.2 | GPL-3.0 |
+| [StoryForge](https://github.com/yuanbw2025/storyforge) | उपन्यास-सृजन, कथा-रूपांतरण और इंटरैक्टिव अनुभव को कवर करने वाला local-first नैरेटिव टूल। | लेखन वर्कबेंच | 1,109 | 5,283 | 2026-12-20 | 84.4 | MIT |
+| [Reveric](https://github.com/looplj/reveric) ★ · लाइसेंस नोटिस | Agent से दीर्घ-उपन्यास, पटकथा-रूपांतरण, स्टोरीबोर्ड, 3D डायरेक्टर डेस्क और एडिटिंग प्रवाह को जोड़ने वाला डेस्कटॉप लेखन वर्कबेंच। | local-first डेस्कटॉप लेखन वर्कबेंच | 1,212 | 440 | 2026-12-20 | 83.9 | AGPL-3.0 + धारा 7 एट्रिब्यूशन आवश्यकता |
 | [novelWriter](https://github.com/saga-soft/novelWriter) | लंबे उपन्यास लिखने के लिए Markdown-शैली और हल्के मेटाडेटा टैग वाला स्थानीय सादा-पाठ संपादक, जो कई दस्तावेज़ों व क्रॉस-रेफ़रेंस को जोड़ता है। | डेस्कटॉप ऐप (सादा-पाठ Markdown शैली) | 3,289 | 502 | 2026-12-01 | 83.5 | GPL-3.0 |
-| [Reveric](https://github.com/looplj/reveric) ★ · लाइसेंस नोटिस | Agent से दीर्घ-उपन्यास, पटकथा-रूपांतरण, स्टोरीबोर्ड, 3D डायरेक्टर डेस्क और एडिटिंग प्रवाह को जोड़ने वाला डेस्कटॉप लेखन वर्कबेंच। | local-first डेस्कटॉप लेखन वर्कबेंच | 1,212 | 422 | 2026-12-19 | 83.4 | AGPL-3.0 + धारा 7 एट्रिब्यूशन आवश्यकता |
-| [NeuroBook](https://github.com/notnotype/neuro-book) | एडिटर, प्रोजेक्ट फ़ाइलें और एक्सपेंडिबल टूल से दीर्घ-कृति लेखन संगठित करता है। | लेखन IDE / प्रीव्यू | 863 | 12,270 | 2026-12-15 | 82.2 | AGPL-3.0 |
-| [Goink](https://github.com/sigpanic/goink) | Agent लेखन-निर्णय, संरचित मेमोरी और लेखन-पश्चात् स्थिति-जाँच को जोड़ने वाला लेखन सिस्टम। | डेस्कटॉप ऐप | 572 | 365 | 2026-12-14 | 78.7 | AGPL-3.0 |
-| [Denova](https://github.com/alfredxw/denova) ★ | उपन्यास, इंटरैक्टिव कथा, संदर्भ-संग्रह और Agent टूल एक ही वर्कस्पेस में रखता है। | लेखन प्लेटफ़ॉर्म | 1,104 | 259 | 2026-12-11 | 78.2 | Apache-2.0 |
+| [NeuroBook](https://github.com/notnotype/neuro-book) | एडिटर, प्रोजेक्ट फ़ाइलें और एक्सपेंडिबल टूल से दीर्घ-कृति लेखन संगठित करता है। | लेखन IDE / प्रीव्यू | 863 | 12,269 | 2026-12-15 | 82.2 | AGPL-3.0 |
+| [Goink](https://github.com/sigpanic/goink) | Agent लेखन-निर्णय, संरचित मेमोरी और लेखन-पश्चात् स्थिति-जाँच को जोड़ने वाला लेखन सिस्टम। | डेस्कटॉप ऐप | 572 | 363 | 2026-12-14 | 78.7 | AGPL-3.0 |
+| [Denova](https://github.com/alfredxw/denova) ★ | उपन्यास, इंटरैक्टिव कथा, संदर्भ-संग्रह और Agent टूल एक ही वर्कस्पेस में रखता है। | लेखन प्लेटफ़ॉर्म | 1,105 | 256 | 2026-12-11 | 78.1 | Apache-2.0 |
 | [OpenFic](https://github.com/syrizelink/OpenFic) | सेटिंग, पात्र और कस्टमाइज़ करने योग्य Prompt / Agent वर्कफ़्लो से दीर्घ-कृति सह-सृजन का साथ देता है। | क्रॉस-प्लेटफ़ॉर्म ऐप | 1,349 | 97 | 2026-12-19 | 75.6 | Apache-2.0 |
-| [easy-writing](https://github.com/yilujian/easy-writing) ★ | लोकल अध्याय-संपादन, वर्ड-गिनती स्टैटिस्टिक्स, AI-सहायित लेखन और रचना-प्रबंधन। | डेस्कटॉप ऐप | 1,050 | 15 | 2026-12-08 | 61.7 | AGPL-3.0 |
-| [Novel Studio](https://github.com/bbaz123/novel-studio) | एडिटर के साथ कथा-सेटिंग, पात्र-स्थिति, foreshadowing प्रबंधन और निरंतरता जाँच। | लोकल Web वर्कबेंच | 10 | 129 | 2026-12-14 | 59.1 | MIT |
-| [AI Novel Generator](https://github.com/YILING0013/AI_NovelGenerator) | पात्र, संबंध, कथा-योजना और मुख्य-पाठ प्रोजेक्ट में रखता है; उम्मीदवार जनरेट होने पर मानव समीक्षा से सहेजा जाता है। | लोकल वर्कबेंच | 6,685 | 5 | 2026-11-05 | 55.9 | AGPL-3.0 |
-| [Vela](https://github.com/heider-x/vela) | रूपरेखा, ड्राफ्टिंग, पुनर्लेखन और समीक्षा को लोकल RAG नॉलेजबेस से जोड़ता है। | डेस्कटॉप IDE | 593 | 10 | 2026-10-19 | 48.3 | GPL-3.0 |
-| [NovelClaw](https://github.com/iLearn-Lab/NovelClaw) | अध्याय-मसौदे, जाँच-योग्य रन, समीक्षा और संपादन-योग्य मेमोरी से दीर्घकालिक सृजन संगठित करता है। | सेल्फ़-होस्टेड वर्कबेंच | 380 | 3 | 2026-10-12 | 40.1 | MIT |
+| [easy-writing](https://github.com/yilujian/easy-writing) ★ | लोकल अध्याय-संपादन, वर्ड-गिनती स्टैटिस्टिक्स, AI-सहायित लेखन और रचना-प्रबंधन। | डेस्कटॉप ऐप | 1,050 | 15 | 2026-12-08 | 61.6 | AGPL-3.0 |
+| [Novel Studio](https://github.com/bbaz123/novel-studio) | एडिटर के साथ कथा-सेटिंग, पात्र-स्थिति, foreshadowing प्रबंधन और निरंतरता जाँच। | लोकल Web वर्कबेंच | 10 | 130 | 2026-12-20 | 60.7 | MIT |
+| [AI Novel Generator](https://github.com/YILING0013/AI_NovelGenerator) | पात्र, संबंध, कथा-योजना और मुख्य-पाठ प्रोजेक्ट में रखता है; उम्मीदवार जनरेट होने पर मानव समीक्षा से सहेजा जाता है। | लोकल वर्कबेंच | 6,686 | 5 | 2026-11-05 | 55.8 | AGPL-3.0 |
+| [Vela](https://github.com/heider-x/vela) | रूपरेखा, ड्राफ्टिंग, पुनर्लेखन और समीक्षा को लोकल RAG नॉलेजबेस से जोड़ता है। | डेस्कटॉप IDE | 593 | 10 | 2026-10-19 | 48.2 | GPL-3.0 |
+| [NovelClaw](https://github.com/iLearn-Lab/NovelClaw) | अध्याय-मसौदे, जाँच-योग्य रन, समीक्षा और संपादन-योग्य मेमोरी से दीर्घकालिक सृजन संगठित करता है। | सेल्फ़-होस्टेड वर्कबेंच | 380 | 3 | 2026-10-12 | 40.0 | MIT |
 | [51mazi](https://github.com/xiaoshengxianjun/51mazi) | उपन्यास-संपादन और लेखन-सहायता टूल; AI लेखन और रचना-सामग्री क्षमताएँ शामिल। | डेस्कटॉप ऐप | 519 | 0 | 2026-08-31 | 29.0 | MIT |
 | [ai-novelist](https://github.com/FlickeringLamp/ai-novelist) | टूल-कॉलिंग और human-in-the-loop के साथ AI टेक्स्ट सह-सृजन का अन्वेषण। | डेस्कटॉप लेखन उपकरण | 227 | 0 | 2026-07-25 | 23.7 | MIT |
 | [xnovelist](https://github.com/giapnguyen74/xnovelist) | ब्राउज़र में पाठ लोकल रूप से संगठित करता है; स्वयं चुना गया मॉडल AI लेखन-सहायता देता है। | ब्राउज़र-लोकल ऐप | 13 | 0 | 2026-06-08 | 12.0 | MIT |
@@ -73,27 +73,27 @@ flowchart LR
 
 | प्रोजेक्ट | उपयोग | रूप | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [InkOS](https://github.com/Narcooo/inkos) ★ | कथा-योजना, लेखन, समीक्षा और संशोधन का समर्थन करने वाला रचनात्मक Agent सिस्टम। | लेखन Agent / वर्कबेंच | 11,823 | 103 | 2026-12-13 | 81.8 | AGPL-3.0 |
-| [Openwrite](https://github.com/LiPu-jpg/Openwrite) | AI वर्कफ़्लो से उपन्यास-सृजन, शैली-प्रसंस्करण और सामग्री-समीक्षा संगठित करता है। | लेखन इंजन | 1,122 | 164 | 2026-11-27 | 72.5 | Apache-2.0 |
-| [Fibb](https://github.com/Ckokoski/Fibb) | उपन्यास व कथेतर लेखकों के लिए स्थानीय-प्रथम स्वायत्त लेखन एजेंट, जो अपनी API कुंजी से शोध, रूपरेखा, लेखन, संपादन व प्रकाशन तैयारी चलाता है। | स्थानीय-प्रथम स्वायत्त लेखन Agent | 142 | 73 | 2026-11-02 | 56.2 | MIT |
+| [InkOS](https://github.com/Narcooo/inkos) ★ | कथा-योजना, लेखन, समीक्षा और संशोधन का समर्थन करने वाला रचनात्मक Agent सिस्टम। | लेखन Agent / वर्कबेंच | 11,824 | 103 | 2026-12-13 | 81.8 | AGPL-3.0 |
+| [Openwrite](https://github.com/LiPu-jpg/Openwrite) | AI वर्कफ़्लो से उपन्यास-सृजन, शैली-प्रसंस्करण और सामग्री-समीक्षा संगठित करता है। | लेखन इंजन | 1,122 | 164 | 2026-11-27 | 72.4 | Apache-2.0 |
+| [Fibb](https://github.com/Ckokoski/Fibb) | उपन्यास व कथेतर लेखकों के लिए स्थानीय-प्रथम स्वायत्त लेखन एजेंट, जो अपनी API कुंजी से शोध, रूपरेखा, लेखन, संपादन व प्रकाशन तैयारी चलाता है। | स्थानीय-प्रथम स्वायत्त लेखन Agent | 142 | 73 | 2026-11-02 | 56.1 | MIT |
 | [novel-harness / Storyteller](https://github.com/Dankular/Storyteller) · लाइसेंस नोटिस | कथा-सेटिंग, प्लॉट-पॉइंट, foreshadowing ledger और निरंतरता-रिकॉर्ड से दीर्घ-कृति के अध्याय-वार लेखन का साथ देता है। | राइटिंग Harness | 0 | 0 | 2026-09-12 | 8.3 | असत्यापित |
 | [Novelist Agent](https://github.com/AxolDad/novelist) · लाइसेंस नोटिस | डेटाबेस-मेमोरी और multi-lane समीक्षा तंत्र से दीर्घकृतिकोत्तर पात्र, कथानक और स्वर को बनाए रखता है। | Agent सिस्टम / Alpha | 2 | 0 | 2026-01-06 | 4.3 | असत्यापित |
 | [Long-Novel-GPT](https://github.com/MaoXiaoYuZ/Long-Novel-GPT) · लाइसेंस नोटिस | रूपरेखा, अध्याय और मुख्य-पाठ की स्तरीय विस्तार-रचना से दीर्घ-उपन्यास जनरेशन संगठित करता है। | दीर्घ-उपन्यास जनरेटर / Agent | 1,263 | 0 | 2025-11-05 | 25.1 | असत्यापित |
-| [Kimi Writing Agent](https://github.com/Doriandarko/kimi-writer) · लाइसेंस नोटिस | मॉडल से योजना, लेखन और फ़ाइल-प्रबंधन करता है; संदर्भ-सारांश से दीर्घ-कृति लेखन फिर उठाता है। | CLI / Agent | 598 | 0 | 2025-11-08 | 22.5 | MIT + वाणिज्यिक एट्रिब्यूशन शर्त |
+| [Kimi Writing Agent](https://github.com/Doriandarko/kimi-writer) · लाइसेंस नोटिस | मॉडल से योजना, लेखन और फ़ाइल-प्रबंधन करता है; संदर्भ-सारांश से दीर्घ-कृति लेखन फिर उठाता है। | CLI / Agent | 599 | 0 | 2025-11-08 | 22.5 | MIT + वाणिज्यिक एट्रिब्यूशन शर्त |
 
 ### दीर्घ-कृति लेखन स्किल और मेथडोलॉजी फ़्रेमवर्क
 
 | प्रोजेक्ट | उपयोग | रूप | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode) | web-novel शोध, विघटन-विश्लेषण, दीर्घ/लघु-कृति लेखन और संशोधन को कवर करने वाला स्किल वर्कफ़्लो। | Agent स्किल पैक | 9,574 | 143 | 2026-12-19 | 84.7 | MIT |
-| [chinese-novelist](https://github.com/PenglongHuang/chinese-novelist-skill) ★ | सवाल-जवाब, रचनात्मक मेमोरी और अध्याय-बाध्यता से चीनी-भाषी उपन्यास-लेखन की सहायता करता है। | Agent Skill | 6,559 | 56 | 2026-12-19 | 78.0 | MIT |
-| [webnovel-writer-opencode](https://github.com/lujih/webnovel-writer-opencode) | दीर्घ web-novel वर्कफ़्लो को OpenCode पर अनुकूलित करता है और लेखन-प्रबंधन क्षमताएँ जोड़ता है। | OpenCode पोर्ट / एक्सटेंशन | 232 | 262 | 2026-12-18 | 74.9 | GPL-3.0 |
-| [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | स्तरीय योजना, कथा-स्थिति और रिट्रीवल से दीर्घ web-novel serialization का साथ देता है। | Agent प्लगइन् / स्किल | 8,238 | 26 | 2026-12-19 | 74.7 | GPL-3.0 |
-| [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) | DeepSeek Harness के लिए कथा-लेखन प्लगइन, जो वेब उपन्यास, लघु नाटक, कथा-खेल और वीडियो सारांश के चार विज़ुअल कार्यस्थल जोड़ता है। | विज़ुअल लेखन प्लगइन (DeepSeek Harness) | 921 | 50 | 2026-12-18 | 70.4 | MIT |
+| [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode) | web-novel शोध, विघटन-विश्लेषण, दीर्घ/लघु-कृति लेखन और संशोधन को कवर करने वाला स्किल वर्कफ़्लो। | Agent स्किल पैक | 9,585 | 143 | 2026-12-19 | 84.6 | MIT |
+| [chinese-novelist](https://github.com/PenglongHuang/chinese-novelist-skill) ★ | सवाल-जवाब, रचनात्मक मेमोरी और अध्याय-बाध्यता से चीनी-भाषी उपन्यास-लेखन की सहायता करता है। | Agent Skill | 6,566 | 56 | 2026-12-19 | 77.9 | MIT |
+| [webnovel-writer-opencode](https://github.com/lujih/webnovel-writer-opencode) | दीर्घ web-novel वर्कफ़्लो को OpenCode पर अनुकूलित करता है और लेखन-प्रबंधन क्षमताएँ जोड़ता है। | OpenCode पोर्ट / एक्सटेंशन | 232 | 262 | 2026-12-18 | 74.8 | GPL-3.0 |
+| [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | स्तरीय योजना, कथा-स्थिति और रिट्रीवल से दीर्घ web-novel serialization का साथ देता है। | Agent प्लगइन् / स्किल | 8,240 | 26 | 2026-12-19 | 74.6 | GPL-3.0 |
+| [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) | DeepSeek Harness के लिए कथा-लेखन प्लगइन, जो वेब उपन्यास, लघु नाटक, कथा-खेल और वीडियो सारांश के चार विज़ुअल कार्यस्थल जोड़ता है। | विज़ुअल लेखन प्लगइन (DeepSeek Harness) | 921 | 50 | 2026-12-18 | 70.3 | MIT |
 | [QianBi-Novel](https://github.com/GLFzr/QianBi-Novel) | BYOK स्थानीय वेब-कथा सह-लेखन कार्यस्थल, जो सूचीबद्ध वर्ल्डबुक, निर्धारक regex गेट जांच और त्रि-स्तरीय समीक्षा से दीर्घ निरंतरता सँभालता है। | गेट-नियंत्रित सह-लेखन कार्यस्थल (डेस्कटॉप) | 55 | 160 | 2026-11-23 | 61.2 | MIT |
-| [FuFu](https://github.com/usagifufu/FuFu-Novel-Writing) · लाइसेंस नोटिस | शोध, विश्व-सेटिंग, रूपरेखा, foreshadowing, अध्याय और परीक्षण से दीर्घ-कृति लेखन-प्रवाह संगठित करता है। | WorkBuddy स्किल पैक | 5 | 8 | 2026-10-19 | 31.2 | असत्यापित |
+| [FuFu](https://github.com/usagifufu/FuFu-Novel-Writing) · लाइसेंस नोटिस | शोध, विश्व-सेटिंग, रूपरेखा, foreshadowing, अध्याय और परीक्षण से दीर्घ-कृति लेखन-प्रवाह संगठित करता है। | WorkBuddy स्किल पैक | 5 | 8 | 2026-10-19 | 31.1 | असत्यापित |
 | [novel-writing-framework](https://github.com/LAY-lgtm/novel-writing-framework) ★ | रूपरेखा, अध्याय-वार लेखन, स्व-जाँच और प्लेटफ़ॉर्म-अनुकूलन को इंजीनियर्ड लेखन-मेथड में संगठित करता है। | मेथडोलॉजी / Agent स्किल | 286 | 0 | 2026-05-31 | 22.3 | MIT |
-| [long-novel-writer](https://github.com/jiaw-Zh/long-novel-writer) · लाइसेंस नोटिस | स्तरीय सारांश और कथा-तथ्य प्रबंधन के इर्द-गिर्द दीर्घकालिक serialization संगठित करता है। | दीर्घ-उपन्यास लेखन Skill | 95 | 0 | 2026-05-15 | 18.1 | असत्यापित |
+| [long-novel-writer](https://github.com/jiaw-Zh/long-novel-writer) · लाइसेंस नोटिस | स्तरीय सारांश और कथा-तथ्य प्रबंधन के इर्द-गिर्द दीर्घकालिक serialization संगठित करता है। | दीर्घ-उपन्यास लेखन Skill | 95 | 0 | 2026-05-15 | 18.0 | असत्यापित |
 | [Novel Writer Skill](https://github.com/xin-yi33/-novel-writer-skill) | रूपरेखा, दीर्घ-कथा स्मृति, राइटर-ब्लॉक सहायता और प्रकाशन प्रवाह वाला वेब-उपन्यास Skill, जिसमें 8-आयामी चीनी कथा लेखन गुणवत्ता-मार्गदर्शिका शामिल है। | Skill पैक | 3 | 0 | 2026-09-18 | 13.7 | MIT |
 
 ### शैली निष्कर्षण और लेखन-शैली मॉडलिंग
@@ -101,7 +101,7 @@ flowchart LR
 | प्रोजेक्ट | उपयोग | रूप | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [xin-skills नॉवेल स्टाइल लॉक](https://github.com/oscar-wang-xin/xin-skills) | उपन्यास नमूनों से सांख्यिकीय गद्य-मापदंड और दस-आयामी लेखन-शैली नियम निकालकर 139 पुन: उपयोग योग्य शैली Skill प्रदान करता है। | Skill पैक | 56 | 28 | 2026-11-27 | 52.4 | MIT |
-| [Writing Voice Skill](https://github.com/shannhk/writing-voice-skill) · लाइसेंस नोटिस | 6-स्तरीय संज्ञानात्मक विश्लेषण (सतही पैटर्न, मनोवैज्ञानिक संरचना, लय और वाक्य-फ़िंगरप्रिंट) के माध्यम से लेखन-स्वर DNA JSON और रिपोर्ट निकालता है। | Skill | 29 | 1 | 2026-11-20 | 33.7 | असत्यापित |
+| [Writing Voice Skill](https://github.com/shannhk/writing-voice-skill) · लाइसेंस नोटिस | 6-स्तरीय संज्ञानात्मक विश्लेषण (सतही पैटर्न, मनोवैज्ञानिक संरचना, लय और वाक्य-फ़िंगरप्रिंट) के माध्यम से लेखन-स्वर DNA JSON और रिपोर्ट निकालता है। | Skill | 29 | 1 | 2026-11-20 | 33.6 | असत्यापित |
 | [WriterDNA](https://github.com/liangjfblue/writer-dna) · लाइसेंस नोटिस | कच्चे लेखों और संदर्भ-पाठ से व्यक्तित्व तथा तकनीक दोनों स्तरों पर शैली-ज्ञानकोश बनाकर व्यक्तिगत लेखन Skill और रीयल-टाइम सुधार नियम संकलित करता है। | Skill डिस्टिलर | 121 | 0 | 2026-04-13 | 18.2 | असत्यापित |
 | [Style Alchemy](https://github.com/snowmays/style-alchemy) | लेखन-नमूनों को मानकीकृत कर पाँच सार्वभौमिक आयामों से विश्लेषण रिपोर्ट, मशीन-पठनीय style_profile.yaml और स्वचालित write-as Skill तैयार करता है। | Skill पैकेज | 50 | 0 | 2026-05-15 | 15.8 | MIT |
 | [ai-novel-workspace](https://github.com/cminn10/ai-novel-workspace) | प्लेटफ़ॉर्म-स्वतंत्र AI उपन्यास कार्यक्षेत्र जो 9 सामान्य और 7 चीनी-विशिष्ट आयामों में शैली-विश्लेषण, 4-स्तरीय नियम-पदानुक्रम और संगति-जाँच जोड़ता है। | वर्कस्पेस और Skill | 12 | 0 | 2026-02-25 | 9.8 | MIT |
@@ -111,29 +111,30 @@ flowchart LR
 
 | प्रोजेक्ट | उपयोग | रूप | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [DeepSeek Harness Prose Standard](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek का आधिकारिक `dsh-prose-standard` Skill, deepseek-harness रिपॉज़िटरी के अंदर: रेपो दस्तावेज़, JSDoc/कोड कमेंट, टेस्ट नोट्स, README, Agent Notes, prompts और UI टेक्स्ट के लिए संपादकीय मानक व समीक्षा प्रवाह, जो हर contract proposition को सुरक्षित रखता है और reasoning transcripts, दोहराव व सजावट हटाता है। | रिपॉज़िटरी-स्तरीय prose-standard Agent Skill | 297,705 | 12,726 | 2026-12-17 | 99.2 | MIT |
-| [Humanizer](https://github.com/blader/humanizer) | आम AI-लेखन-लक्षणों के आधार पर पाठ जाँचकर पुनर्लेखन करता है। | अंग्रेज़ी पॉलिश Skill | 82,614 | 86 | 2026-12-19 | 89.4 | MIT |
-| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) ★ | template-जैसी AI शैली का निदान और पुनर्लेखन; केवल-डिटेक्शन और इन-प्लेस एडिटिंग जैसे मोड देता है। | Agent Skill / जाँच उपकरण | 6,830 | 346 | 2026-12-19 | 88.3 | MIT |
-| [Humanize KR (im-not-ai)](https://github.com/epoko77-ai/im-not-ai) | कोरियाई CLI skill जो तथ्यों व अंकों को बदले बिना 10 श्रेणियों व 85 उप-पैटर्न पर अनुवादित शैली व यांत्रिक दोहराव पहचानकर सुधारती है। | कोरियाई ह्यूमनाइज़र CLI Skill | 7,139 | 194 | 2026-12-15 | 84.2 | MIT |
-| [Sepia](https://github.com/Nanako0129/sepia) ★ | पहले उपन्यास की कथा-संरचना ठीक करता है, फिर शब्द-वाक्य संभालता है; अन्य शैलियाँ स्थिति के अनुसार नियम। | Agent Skill | 4,120 | 119 | 2026-12-05 | 77.1 | MIT |
-| [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | Agent skill जो LLM से ASD-STE100 नियंत्रित अंग्रेज़ी में दस्तावेज़ और उत्तर लिखाती है: छोटे वाक्य, सकर्मी विधि, एक शब्द-एक अर्थ; डिफ़ॉल्ट सरल, मांग पर सख़्त। | नियंत्रित-अंग्रेज़ी लेखन Skill | 4,910 | 46 | 2026-12-15 | 74.9 | MIT |
-| [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | सरलीकृत चीनी गद्य से यांत्रिक ढर्रे और अनुवाद-शैली हटाकर तथ्यों व मूल स्वर को सुरक्षित रखते हुए स्वाभाविक पुनर्लेखन करने वाली skill। | सरलीकृत-चीनी पुनर्लेखन Skill | 1,164 | 20 | 2026-12-19 | 66.4 | MIT |
-| [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer) | दो-पास पुनर्लेखन: पहले Wikipedia की Signs of AI writing सूची के 26 AI लक्षण हटाता है, फिर वाक्यों को ASD-STE100 नियंत्रित अंग्रेज़ी की ओर दोबारा बनाता है। | अंग्रेज़ी पुनर्लेखन Skill | 1,426 | 14 | 2026-11-24 | 59.3 | MIT |
-| [Humanizer-zh](https://github.com/op7418/Humanizer-zh) | चीनी-भाषी नियमों से यांत्रिक और सारहीन AI अभिव्यक्ति-पैटर्न की पहचान व सुधार करता है। | चीनी पॉलिश Skill | 25,260 | 1 | 2026-09-23 | 48.5 | MIT |
-| [qifeng-writing](https://github.com/Yuriloll/qifeng-writing) ★ | चीनी-भाषी सोशल पोस्ट और लेखों में तथ्य, संरचना, कथा और भाषा की समस्याओं का निदान करता है। | चीनी लेखन Skill | 42 | 0 | 2026-08-31 | 20.4 | MIT |
-| [llmlint](https://github.com/notnotype/llmlint) | नियमों से लेखन-चिह्नों को स्कैन करके संशोधन के लिए स्थान-निर्दिष्ट समस्याएँ देता है। | टेक्स्ट रूल चेकर | 13 | 0 | 2026-08-15 | 15.3 | AGPL-3.0 |
+| [DeepSeek Harness Prose Standard](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek का आधिकारिक `dsh-prose-standard` Skill, deepseek-harness रिपॉज़िटरी के अंदर: रेपो दस्तावेज़, JSDoc/कोड कमेंट, टेस्ट नोट्स, README, Agent Notes, prompts और UI टेक्स्ट के लिए संपादकीय मानक व समीक्षा प्रवाह, जो हर contract proposition को सुरक्षित रखता है और reasoning transcripts, दोहराव व सजावट हटाता है। | रिपॉज़िटरी-स्तरीय prose-standard Agent Skill | 297,794 | 12,573 | 2026-12-17 | 99.2 | MIT |
+| [Humanizer](https://github.com/blader/humanizer) | आम AI-लेखन-लक्षणों के आधार पर पाठ जाँचकर पुनर्लेखन करता है। | अंग्रेज़ी पॉलिश Skill | 82,675 | 86 | 2026-12-19 | 89.3 | MIT |
+| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) ★ | template-जैसी AI शैली का निदान और पुनर्लेखन; केवल-डिटेक्शन और इन-प्लेस एडिटिंग जैसे मोड देता है। | Agent Skill / जाँच उपकरण | 6,836 | 346 | 2026-12-19 | 88.3 | MIT |
+| [Humanize KR (im-not-ai)](https://github.com/epoko77-ai/im-not-ai) | कोरियाई CLI skill जो तथ्यों व अंकों को बदले बिना 10 श्रेणियों व 85 उप-पैटर्न पर अनुवादित शैली व यांत्रिक दोहराव पहचानकर सुधारती है। | कोरियाई ह्यूमनाइज़र CLI Skill | 7,143 | 194 | 2026-12-15 | 84.2 | MIT |
+| [Sepia](https://github.com/Nanako0129/sepia) ★ | पहले उपन्यास की कथा-संरचना ठीक करता है, फिर शब्द-वाक्य संभालता है; अन्य शैलियाँ स्थिति के अनुसार नियम। | Agent Skill | 4,121 | 119 | 2026-12-05 | 77.1 | MIT |
+| [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | Agent skill जो LLM से ASD-STE100 नियंत्रित अंग्रेज़ी में दस्तावेज़ और उत्तर लिखाती है: छोटे वाक्य, सकर्मी विधि, एक शब्द-एक अर्थ; डिफ़ॉल्ट सरल, मांग पर सख़्त। | नियंत्रित-अंग्रेज़ी लेखन Skill | 4,912 | 46 | 2026-12-15 | 74.8 | MIT |
+| [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | सरलीकृत चीनी गद्य से यांत्रिक ढर्रे और अनुवाद-शैली हटाकर तथ्यों व मूल स्वर को सुरक्षित रखते हुए स्वाभाविक पुनर्लेखन करने वाली skill। | सरलीकृत-चीनी पुनर्लेखन Skill | 1,165 | 20 | 2026-12-19 | 66.4 | MIT |
+| [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer) | दो-पास पुनर्लेखन: पहले Wikipedia की Signs of AI writing सूची के 26 AI लक्षण हटाता है, फिर वाक्यों को ASD-STE100 नियंत्रित अंग्रेज़ी की ओर दोबारा बनाता है। | अंग्रेज़ी पुनर्लेखन Skill | 1,426 | 14 | 2026-11-24 | 59.2 | MIT |
+| [Humanizer-zh](https://github.com/op7418/Humanizer-zh) | चीनी-भाषी नियमों से यांत्रिक और सारहीन AI अभिव्यक्ति-पैटर्न की पहचान व सुधार करता है। | चीनी पॉलिश Skill | 25,268 | 1 | 2026-09-23 | 48.5 | MIT |
+| [maliang-deai](https://github.com/Deng-m1/maliang-deai) | 5 लेखन डोमेन (कथा-साहित्य संवाद पृथक्करण सहित) के लिए लोकल-फर्स्ट AI लेखन-पैटर्न स्कैनर और Fact-Lock एंकर सत्यापन टूल, जो Python CLI, Agent Skill और स्वतंत्र MCP Server के रूप में उपलब्ध है। | Agent Skill / CLI / MCP Server | 0 | 8 | 2026-12-20 | 37.3 | MIT |
+| [qifeng-writing](https://github.com/Yuriloll/qifeng-writing) ★ | चीनी-भाषी सोशल पोस्ट और लेखों में तथ्य, संरचना, कथा और भाषा की समस्याओं का निदान करता है। | चीनी लेखन Skill | 42 | 0 | 2026-08-31 | 20.3 | MIT |
+| [llmlint](https://github.com/notnotype/llmlint) | नियमों से लेखन-चिह्नों को स्कैन करके संशोधन के लिए स्थान-निर्दिष्ट समस्याएँ देता है। | टेक्स्ट रूल चेकर | 13 | 0 | 2026-08-15 | 15.2 | AGPL-3.0 |
 
 ### पटकथा, शॉर्ट ड्रामा रूपांतरण और फ़िल्मी व्याख्या
 
 | प्रोजेक्ट | उपयोग | रूप | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [drama-skills](https://github.com/zenstory-ai/drama-skills) | शॉर्ट ड्रामा कथा-डेवलपमेंट, पटकथा, संपत्ति-प्रबंधन और स्टोरीबोर्ड के इर्द-गिर्द सृजन-प्रवाह संगठित करता है। | शॉर्ट ड्रामा स्किल पैक | 6,016 | 136 | 2026-12-18 | 82.5 | MIT |
-| [shuohao-skills](https://github.com/eternityspring/shuohao-skills) ★ | शॉर्ट ड्रामा निर्माण की सात skills: novel-outline रूपांतरण रूपरेखा, novel-characters पात्र-बाइबल, novel-art दृश्य व प्रॉप बाइबल, novel-script पटकथा, novel-staging opening blocking और novel-storyboard स्टोरीबोर्ड; साथ में स्वतंत्र character-refs, जो वाकई पात्र reference images बनाता है। | शॉर्ट ड्रामा निर्माण स्किल पैक | 7,819 | 45 | 2026-12-16 | 76.6 | Apache-2.0 |
-| [Story Architect (starc)](https://github.com/story-apps/starc) | KIT Scenarist टीम द्वारा C++/Qt में निर्मित क्रॉस-प्लेटफ़ॉर्म पटकथा व कथा कार्यस्थल, जिसमें कार्ड योजना, उपन्यास और Fountain/Final Draft विनिमय है। | क्रॉस-प्लेटफ़ॉर्म पटकथा डेस्कटॉप ऐप | 448 | 137 | 2026-12-19 | 73.8 | GPL-3.0 |
-| [screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | पटकथा, टीवी लेखन और नाट्यशास्त्र के लिए agentskills.io मानक की 27 एजेंट स्किल्स का संग्रह, Claude Code और Codex दोनों में उपयोगी। | पटकथा व नाट्यलेखन Agent Skills | 2,381 | 8 | 2026-11-24 | 58.1 | MIT |
-| [juben / ai-juben](https://github.com/VanGong1999/juben) ★ | पेशेवर Agent वर्कफ़्लो से फ़िल्म-प्लानिंग, पटकथा-लेखन और मूल्यांकन की सहायता करता है। | पटकथा Agent प्लेटफ़ॉर्म | 204 | 9 | 2026-12-16 | 55.4 | MIT |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) ★ | Agent को फ़िल्मी व्याख्या-निर्माण के लिए CLI कॉल करना निर्देशित करता है। | CLI-सहायक Skill | 3,520 | 0 | 2026-07-05 | 32.2 | MIT |
-| [ai-short-drama](https://github.com/Hao0321/ai-short-drama) | AI शॉर्ट ड्रामा के लिए कथा-डिज़ाइन और पटकथा-लेखन का Skill। | पटकथा-लेखन Skill | 93 | 0 | 2026-08-13 | 21.8 | MIT |
+| [drama-skills](https://github.com/zenstory-ai/drama-skills) | शॉर्ट ड्रामा कथा-डेवलपमेंट, पटकथा, संपत्ति-प्रबंधन और स्टोरीबोर्ड के इर्द-गिर्द सृजन-प्रवाह संगठित करता है। | शॉर्ट ड्रामा स्किल पैक | 6,029 | 136 | 2026-12-18 | 82.4 | MIT |
+| [shuohao-skills](https://github.com/eternityspring/shuohao-skills) ★ | शॉर्ट ड्रामा निर्माण की सात skills: novel-outline रूपांतरण रूपरेखा, novel-characters पात्र-बाइबल, novel-art दृश्य व प्रॉप बाइबल, novel-script पटकथा, novel-staging opening blocking और novel-storyboard स्टोरीबोर्ड; साथ में स्वतंत्र character-refs, जो वाकई पात्र reference images बनाता है। | शॉर्ट ड्रामा निर्माण स्किल पैक | 7,830 | 45 | 2026-12-16 | 76.5 | Apache-2.0 |
+| [Story Architect (starc)](https://github.com/story-apps/starc) | KIT Scenarist टीम द्वारा C++/Qt में निर्मित क्रॉस-प्लेटफ़ॉर्म पटकथा व कथा कार्यस्थल, जिसमें कार्ड योजना, उपन्यास और Fountain/Final Draft विनिमय है। | क्रॉस-प्लेटफ़ॉर्म पटकथा डेस्कटॉप ऐप | 448 | 137 | 2026-12-19 | 73.7 | GPL-3.0 |
+| [screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | पटकथा, टीवी लेखन और नाट्यशास्त्र के लिए agentskills.io मानक की 27 एजेंट स्किल्स का संग्रह, Claude Code और Codex दोनों में उपयोगी। | पटकथा व नाट्यलेखन Agent Skills | 2,382 | 8 | 2026-11-24 | 58.1 | MIT |
+| [juben / ai-juben](https://github.com/VanGong1999/juben) ★ | पेशेवर Agent वर्कफ़्लो से फ़िल्म-प्लानिंग, पटकथा-लेखन और मूल्यांकन की सहायता करता है। | पटकथा Agent प्लेटफ़ॉर्म | 204 | 9 | 2026-12-16 | 55.3 | MIT |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) ★ | Agent को फ़िल्मी व्याख्या-निर्माण के लिए CLI कॉल करना निर्देशित करता है। | CLI-सहायक Skill | 3,521 | 0 | 2026-07-05 | 32.2 | MIT |
+| [ai-short-drama](https://github.com/Hao0321/ai-short-drama) | AI शॉर्ट ड्रामा के लिए कथा-डिज़ाइन और पटकथा-लेखन का Skill। | पटकथा-लेखन Skill | 93 | 0 | 2026-08-13 | 21.7 | MIT |
 
 ### रचनात्मक लेखन मूल्यांकन उपकरण
 

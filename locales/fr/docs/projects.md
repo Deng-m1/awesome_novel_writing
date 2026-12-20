@@ -9,7 +9,7 @@ Organise la production d'un roman entier autour de l'univers, des personnages, d
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier desktop / auto-hébergé.
 - Périmètre d'application : Anciennement AI Novel Writing Assistant ; la licence demande de vérifier en parallèle le noyau et les composants commerciaux.
-- État de maintenance : Commits sur les 90 derniers jours ; 488 commits sur 30 jours, 1145 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 487 commits sur 30 jours, 1145 commits sur 90 jours.
 - Licence : [AGPL-3.0 + conditions commerciales supplémentaires](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE) ; Conditions de licence supplémentaires. La LICENSE liste l'AGPL et une autorisation commerciale distincte pour l'usage en service ; consigné dans les termes de l'auteur, sans réduire cela à un AGPL sans conditions.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7).
 
@@ -19,7 +19,7 @@ Atelier d'écriture long format, de la bible et du découpage de chapitres jusqu
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Application de bureau.
 - Périmètre d'application : Anciennement AI Novel Writer ; les modèles se branchent séparément ; distinguer le produit desktop principal du plugin DSH en version d'aperçu de développement.
-- État de maintenance : Commits sur les 90 derniers jours ; 3410 commits sur 30 jours, 7810 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 3414 commits sur 30 jours, 7816 commits sur 90 jours.
 - Licence : [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17).
 
@@ -29,9 +29,19 @@ Outil narratif local-first couvrant l'écriture de romans, l'adaptation de réci
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier de création.
 - Périmètre d'application : Inclut aussi scénarios, bandes dessinées et mondes interactifs ; il ne faut pas traiter toutes les fonctions comme des capacités d'écriture de prose.
-- État de maintenance : Commits sur les 90 derniers jours ; 2924 commits sur 30 jours, 5259 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 2915 commits sur 30 jours, 5283 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
+
+## [Reveric](https://github.com/looplj/reveric)
+
+Atelier de création desktop reliant longs romans, adaptation de scénarios, storyboard, table de réalisation 3D et montage via des agents.
+
+- Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier de création desktop local-first.
+- Périmètre d'application : La branche par défaut est unstable ; le projet est BYOK — un stockage local des textes ne signifie pas que les données ne sortent pas lors de l'appel de modèles distants de texte, d'image, d'audio ou de vidéo.
+- État de maintenance : Commits sur les 90 derniers jours ; 212 commits sur 30 jours, 440 commits sur 90 jours.
+- Licence : [AGPL-3.0 + exigence d'attribution Section 7](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/NOTICES) ; Conditions de licence supplémentaires. Les interfaces modifiées doivent conserver « Based on Reveric by looplj. » et le lien vers le projet d'origine ; une voie de licence commerciale est prévue et les matériaux tiers gardent leurs propres licences.
+- Vérification fonctionnelle : 2026-11-06 ; [Source 1](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L76) · [Source 2](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L91).
 
 ## [novelWriter](https://github.com/saga-soft/novelWriter)
 
@@ -43,23 +53,13 @@ Outil narratif local-first couvrant l'écriture de romans, l'adaptation de réci
 - Licence : [GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md) ; Licence ouverte vérifiée. La LICENSE.md racine est GPL-3.0 selon GitHub SPDX ; les installateurs et dépendances tierces gardent leurs conditions.
 - Vérification fonctionnelle : 2026-12-01 ; [Source 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9).
 
-## [Reveric](https://github.com/looplj/reveric)
-
-Atelier de création desktop reliant longs romans, adaptation de scénarios, storyboard, table de réalisation 3D et montage via des agents.
-
-- Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier de création desktop local-first.
-- Périmètre d'application : La branche par défaut est unstable ; le projet est BYOK — un stockage local des textes ne signifie pas que les données ne sortent pas lors de l'appel de modèles distants de texte, d'image, d'audio ou de vidéo.
-- État de maintenance : Commits sur les 90 derniers jours ; 199 commits sur 30 jours, 422 commits sur 90 jours.
-- Licence : [AGPL-3.0 + exigence d'attribution Section 7](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/NOTICES) ; Conditions de licence supplémentaires. Les interfaces modifiées doivent conserver « Based on Reveric by looplj. » et le lien vers le projet d'origine ; une voie de licence commerciale est prévue et les matériaux tiers gardent leurs propres licences.
-- Vérification fonctionnelle : 2026-11-06 ; [Source 1](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L76) · [Source 2](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L91).
-
 ## [NeuroBook](https://github.com/notnotype/neuro-book)
 
 Organise l'écriture long format avec éditeur, fichiers de projet et outils extensibles.
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : IDE de création / version d'aperçu.
 - Périmètre d'application : La v2 est en cours de refonte ; un studio d'écriture IA de ce type figure sur la roadmap et n'est pas déclaré livré au titre des fonctions des anciennes versions.
-- État de maintenance : Commits sur les 90 derniers jours ; 5378 commits sur 30 jours, 12270 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 5332 commits sur 30 jours, 12269 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/notnotype/neuro-book/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/notnotype/neuro-book/blob/16cfeb9d589761ee823ab6e87bebeec58ba7abf1/README.md#L26).
 
@@ -69,7 +69,7 @@ Système d'écriture combinant décisions d'écriture par agent, mémoire struct
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Application de bureau.
 - Périmètre d'application : Nécessite la configuration d'un modèle ; la « prise de décision en temps réel » est une description de conception du projet, pas une qualité mesurée.
-- État de maintenance : Commits sur les 90 derniers jours ; 16 commits sur 30 jours, 365 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 16 commits sur 30 jours, 363 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/sigpanic/goink/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/sigpanic/goink/blob/c6a221c3b9a2b1c14db3ecc5028844b9c4e4449e/README.md#L6).
 
@@ -79,7 +79,7 @@ Réunit romans, histoires interactives, bases documentaires et outils d'agents d
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Plateforme de création.
 - Périmètre d'application : Couvre aussi le jeu de rôle ; les fonctions d'expérience de jeu ne valent pas une capacité de génération automatique de romans longs.
-- État de maintenance : Commits sur les 90 derniers jours ; 44 commits sur 30 jours, 259 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 44 commits sur 30 jours, 256 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/alfredxw/denova/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/alfredxw/denova/blob/94562b4e918da50487f609fa27522f339eba9bec/README.md#L58).
 
@@ -109,7 +109,7 @@ Co-création long format appuyée sur la bible, les personnages et des workflows
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier web local.
 - Périmètre d'application : La branche par défaut est Experimental-Version-v1.0 ; une branche expérimentale ne s'assimile pas à une version stable.
-- État de maintenance : Commits sur les 90 derniers jours ; 7 commits sur 30 jours, 129 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 8 commits sur 30 jours, 130 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/bbaz123/novel-studio/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/bbaz123/novel-studio/blob/fda67b0a19b9819c8e61ea62a06a4f9ea456ada2/README.md#L5).
 
@@ -419,7 +419,7 @@ Skill officiel `dsh-prose-standard` de DeepSeek dans le dépôt deepseek-harness
 
 - Catégorie : Révision stylistique, détemplatisation et contrôle qualité ; forme : Skill d'agent de norme de prose à l'échelle du dépôt.
 - Périmètre d'application : Son périmètre réel est l'écriture technique et les commentaires de code dans le dépôt deepseek-harness, pas l'édition générale de prose chinoise pour retirer le style IA ni la révision de fiction ; SKILL.md exige un scope explicite, exclut vendor/ et les Agent Notes archivées par défaut, et dépend de l'AGENTS.md, des chemins de documentation et des scripts de vérification du dépôt : il ne s'applique pas directement à la prose de roman. La suggestion du post de confier la norme à un agent pour en distiller un Skill personnel anti-style-IA est une adaptation secondaire, pas une fonction officielle du dépôt, et son effet n'est pas vérifié. Le Skill se présente comme guidance, not a script/checklist, et ne fournit aucun détecteur automatique ; il requiert un agent hôte. MIT couvre le code du dépôt ; exemples et contenus tiers gardent leurs conditions.
-- État de maintenance : Commits sur les 90 derniers jours ; 2701 commits sur 30 jours, 12726 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 2611 commits sur 30 jours, 12573 commits sur 90 jours.
 - Licence : [MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est MIT (Copyright 2026 DeepSeek), conforme au SPDX GitHub ; exemples et contenus tiers gardent leurs conditions.
 - Vérification fonctionnelle : 2026-12-17 ; [Source 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [Source 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [Source 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [Source 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [Source 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [Source 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [Source 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [Source 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [Source 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [Source 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [Source 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1).
 
@@ -502,6 +502,16 @@ Repère et corrige les tournures IA mécaniques ou vagues grâce à des règles 
 - État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 1 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/op7418/Humanizer-zh/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/README.md#L1).
+
+## [maliang-deai](https://github.com/Deng-m1/maliang-deai)
+
+Analyseur local de motifs d'écriture IA et vérificateur d'ancres Fact-Lock couvrant 5 domaines (dont l'isolation des dialogues de fiction), proposé en CLI Python, Agent Skill et serveur MCP autonome.
+
+- Catégorie : Révision stylistique, détemplatisation et contrôle qualité ; forme : Agent Skill / CLI / serveur MCP.
+- Périmètre d'application : Couvre fiction, articles, textes académiques, marketing et rédaction technique en ZH/EN/JA/KO ; l'analyse locale et la vérification Fact-Lock fonctionnent hors ligne sans clé, tandis que l'API cloud de réécriture chinoise reste optionnelle.
+- État de maintenance : Commits sur les 90 derniers jours ; 8 commits sur 30 jours, 8 commits sur 90 jours.
+- Licence : [MIT](https://api.github.com/repos/Deng-m1/maliang-deai/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; l'API cloud optionnelle de réécriture en chinois relève de conditions de service distinctes.
+- Vérification fonctionnelle : 2026-12-20 ; [Source 1](https://github.com/Deng-m1/maliang-deai/blob/2f67321237349bdc5b08e034d40d69043db04aaf/README.md#L7).
 
 ## [qifeng-writing](https://github.com/Yuriloll/qifeng-writing)
 
